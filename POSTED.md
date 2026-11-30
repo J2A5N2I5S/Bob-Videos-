@@ -1,0 +1,11 @@
+# Geplante / gepostete Videos (Europe/Berlin)
+
+| Termin | Video | Datei | vidIQ postId |
+|---|---|---|---|
+| 30.11.2026 12:00 | Keiner arbeitet | Bob_Keiner_Arbeitet.mp4 | 266eff20-bb9b-416c-a307-38f935c197fb |
+| 30.11.2026 15:00 | Kein Geld | Bob_Kein_Geld.mp4 | 08b26980-659a-42aa-9cf9-3af20d7f4b5e |
+| 30.11.2026 20:00 | Spiegelbild 5 Sekunden voraus | Bob_Spiegelbild.mp4 | 02d262ce-19dc-46b0-821c-c5550cd840b8 |
+| 01.12.2026 12:00 | Zahl über dem Kopf | Bob_Zahl_ueber_dem_Kopf.mp4 | 655418b7-26cd-4a75-be18-1f7b87ad4388 |
+| 01.12.2026 17:00 | Schatten kündigt (61,7 s) | Bob_Schatten_kuendigt.mp4 | 595820d5-2789-48c5-ba00-c7c5d5787cc6 |
+
+Nächster freier Slot: 01.12.2026 19:00

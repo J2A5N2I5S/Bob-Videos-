@@ -1,0 +1,24 @@
+# Ideen-Warteschlange (oben = als Nächstes)
+
+- [ ] Was wäre, wenn die Zeit jedes Mal stehen bleibt, wenn du die Luft anhältst? (Idee des Creators)
+- [ ] Was wäre, wenn du jede Nacht im Traum eines anderen aufwachst?
+- [ ] Was wäre, wenn Tiere plötzlich sprechen könnten – und alle Geheimnisse ausplaudern?
+- [ ] Was wäre, wenn du jedes Mal schrumpfst, wenn du lügst?
+- [ ] Was wäre, wenn die Schwerkraft jeden Tag für 10 Sekunden ausfällt?
+- [ ] Was wäre, wenn dein Handy deine Gedanken postet?
+- [ ] Was wäre, wenn jeder Mensch nur noch 100 Wörter am Tag sprechen darf?
+- [ ] Was wäre, wenn du deine Erinnerungen verkaufen könntest?
+- [ ] Was wäre, wenn Hausaufgaben lebendig wären und zurückschlagen?
+- [ ] Was wäre, wenn du jeden Morgen in einem anderen Land aufwachst?
+- [ ] Was wäre, wenn deine Katze heimlich die Welt regiert?
+- [ ] Was wäre, wenn Farben verschwinden – eine nach der anderen?
+- [ ] Was wäre, wenn du dein jüngeres Ich für einen Tag triffst?
+- [ ] Was wäre, wenn jeder Sturz dich 1 Jahr jünger macht? (Bob-Universum, Kevin als Gegenspieler)
+- [ ] Was wäre, wenn das Internet einen Tag lang weg ist?
+- [ ] Was wäre, wenn du alles hörst, was Leute über dich denken?
+- [ ] Was wäre, wenn Monster unter dem Bett Angst vor Kindern hätten?
+- [ ] Was wäre, wenn Bob plötzlich unsichtbar wird – aber nur für Lena nicht?
+- [ ] Was wäre, wenn jede Lüge deine Nase leuchten lässt?
+- [ ] Was wäre, wenn du nur noch rückwärts laufen könntest?
+
+Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
