@@ -7,14 +7,14 @@ const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome'
 const page = await browser.newPage({ viewport: { width: 720, height: 1280 } });
 page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.error('[page]', m.text()); });
 page.on('pageerror', e => console.error('[pageerror]', e.message));
-await page.goto('http://127.0.0.1:8123/index.html' + (process.env.LANG_EN ? '?lang=en' : ''));
+await page.goto('http://127.0.0.1:8123/index.html' + (process.env.VID ? '?v=' + process.env.VID : process.env.LANG_EN ? '?lang=en' : ''));
 await page.waitForFunction(() => window.READY === true, null, { timeout: 60000 });
 const info = await page.evaluate(() => window.init());
 if (mode === 'stills') {
-  fs.mkdirSync('stills', { recursive: true });
+  const sd = process.env.VID ? process.env.VID + '/stills' : 'stills'; fs.mkdirSync(sd, { recursive: true });
   for (const t of a.split(',').map(Number)) {
     const d = await page.evaluate(t => window.renderAt(t), t);
-    fs.writeFileSync(`stills/t${t.toFixed(2)}.jpg`, Buffer.from(d.split(',')[1], 'base64'));
+    fs.writeFileSync(`${sd}/t${t.toFixed(2)}.jpg`, Buffer.from(d.split(',')[1], 'base64'));
   }
 } else {
   const fps = 30, start = Number(a), end = Number(b);

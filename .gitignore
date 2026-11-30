@@ -7,3 +7,13 @@ engine/audio*.wav
 engine/vo*/*.wav
 engine/vo*/*.npy
 engine/sheet*.png
+# Rule City engine build outputs
+rulecity/engine/node_modules/
+rulecity/engine/package-lock.json
+rulecity/engine/rc*/parts/
+rulecity/engine/rc*/stills/
+rulecity/engine/rc*/*.mp4
+rulecity/engine/rc*/*.wav
+rulecity/engine/rc*/*.mp3
+rulecity/engine/rc*/*.png
+rulecity/engine/rc*/*.log

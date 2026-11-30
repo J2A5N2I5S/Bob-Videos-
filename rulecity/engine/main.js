@@ -1,5 +1,8 @@
 import * as THREE from 'three';
-import { SHOTS, TOTAL, EN } from './shots.js';
+const VID = new URLSearchParams(location.search).get('v');
+const MOD = await import(VID ? `./${VID}/shots.js` : './shots.js');
+const { SHOTS, TOTAL } = MOD; const EN = VID ? true : MOD.EN;
+const ENDTEXT = MOD.ENDTEXT || (EN ? 'FOLLOW FOR PART 2!' : 'FOLGE FÜR TEIL 2!');
 import { FONT } from './lib.js';
 
 const W = 720, H = 1280;
@@ -44,7 +47,7 @@ function overlay(T, o) {
     const a = s(u / .25);
     g.save(); g.globalAlpha = a; g.translate(W / 2, H * .17); g.scale(.6 + .4 * a, .6 + .4 * a); g.rotate(-.05);
     g.fillStyle = '#ff2d55'; roundRect(-300, -70, 600, 140, 40); g.fill();
-    const ft = EN ? 'FOLLOW FOR PART 2!' : 'FOLGE FÜR TEIL 2!'; strokeText(ft, 0, 4, fitSize(ft, 76, 560), '#fff', '#7a0018', .14); g.restore();
+    const ft = ENDTEXT; strokeText(ft, 0, 4, fitSize(ft, 76, 560), '#fff', '#7a0018', .14); g.restore();
     const b = s((u - .5) / .25);
     if (b > 0) {
       g.save(); g.globalAlpha = b; g.translate(W / 2, H * .82);
@@ -79,12 +82,12 @@ window.renderAt = function (Tout) {
   renderer.render(s.scene, s.camera);
   g.drawImage(renderer.domElement, 0, 0);
   overlay(T, o);
-  caption(Tout, o.endcard !== undefined && o.endcard > 0 && T > 56.6);
+  caption(Tout, VID ? (o.endcard !== undefined && o.endcard > (MOD.CAPHIDE ?? 99)) : (o.endcard !== undefined && o.endcard > 0 && T > 56.6));
   return out.toDataURL('image/jpeg', 0.92);
 };
 window.init = async function () {
-  WORDS = await (await fetch(EN ? 'words_en.json' : 'words.json')).json();
-  if (EN) { WARP = await (await fetch('warp_en.json')).json(); OUT_TOTAL = WARP[WARP.length - 1][0]; }
+  WORDS = await (await fetch(VID ? `${VID}/words.json` : EN ? 'words_en.json' : 'words.json')).json();
+  if (EN && !VID) { WARP = await (await fetch('warp_en.json')).json(); OUT_TOTAL = WARP[WARP.length - 1][0]; }
   await document.fonts.load(`700 40px Fredoka`); await document.fonts.ready;
   return { total: OUT_TOTAL, shots: SHOTS.map(s => [s.t0, s.t1]) };
 };
