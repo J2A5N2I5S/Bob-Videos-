@@ -15,11 +15,14 @@ Nebenfiguren: Lena (gelb), Mia (blau, Schleife), Kevin (grün, Kappe, €-Augen,
 2. **Skript**: 15–18 kurze Sätze, ~55–60 s Sprechzeit, mit v4-Tags wie `[excited]`, `[sad]`, `[shocked]`.
 3. **Voiceover**: ElevenLabs `creative_generate_speech`, `model_id=eleven_v4`, Stimme **Benjamin** `RmZ01TOgdqtIMGL9JpV7`, `generations_count=1`. Nach ~40 s `creative_get_flow_run_status`, MP3 per `curl` von `elevenlabsusercontent.com` laden.
 4. **Sätze finden**: Pausen per RMS-Analyse (siehe frühere Läufe), Sätze den Zeilen zuordnen.
-5. **Szenen**: eine Szene pro Satz, Szenendauer = Satzlänge + 0,3–0,8 s; Gesamtlänge ≥ 61 s. Vorlage: `engine/bob11.py` (datengetriebene Szenenstarts `ST`, Silhouetten, Bühne, Spiegel etc.). Weitere Requisiten in `bob3–bob10.py`.
+5. **Szenen**: eine Szene pro Satz, Szenendauer = Satzlänge + 0,3–0,8 s; Gesamtlänge ≥ 61 s. Vorlage: `engine/bob14.py` (neueste, mit Tieren + Sprechblasen `say()`) bzw. `engine/bob11.py` (datengetriebene Szenenstarts `ST`, Silhouetten, Bühne, Spiegel etc.). Weitere Requisiten in `bob3–bob10.py`.
 6. **Rendern**: 1080×1920, 30 fps, pro Szene eigene MP4 (libx264 crf 18 veryfast), dann concat.
 7. **Ton**: Vorlage `engine/audio11.py` (synthetische Musik nach Stimmung + SFX, Voiceover mit Ducking). Voiceover-Segmente in `voNN_segments.py`.
 8. **Upload**: MP4 in dieses Repo committen + pushen, dann `vidiq_video_upload` mit `https://raw.githubusercontent.com/J2A5N2I5S/bob-videos-/<COMMIT-SHA>/<datei>.mp4` (immer Commit-SHA, nicht `main`, wegen Cache).
 9. **TikTok**: `vidiq_social_post_draft_create` mit privacyLevel `PUBLIC_TO_EVERYONE`, allowComment true, musicUsageConfirmed true, isAiGenerated true. Text: Hook-Frage + Emoji + 5 Hashtags (#waswärewenn #animation #fürdich + 2 Themen-Tags).
-10. **Termin**: nächster freier Slot **12:00 / 17:00 / 19:00** (Europe/Berlin), max. 3 pro Tag, nie zwei im selben Slot. Belegte Slots in `POSTED.md` prüfen.
+10. **Termin** (Europe/Berlin), nie zwei im selben Slot, belegte Slots in `POSTED.md` prüfen:
+    - **Sprint-Woche 01.–07.12.2026** (vom Creator am 30.11.2026 bestellt): 6 Videos pro Tag, Slots **09:00 / 12:00 / 15:00 / 17:00 / 19:00 / 21:00**. Die Aufgabe läuft dann 6× täglich (07:37, 09:37, 10:37, 11:37, 13:37, 21:37).
+    - **Ab 08.12.2026**: wieder 3 pro Tag, Slots **12:00 / 17:00 / 19:00**. Nur die Läufe um 07:37, 10:37 und 13:37 machen ein Video, die anderen enden ohne Nachricht.
+    - ElevenLabs-Guthaben vor jedem Voiceover prüfen (ca. 1.300 Credits pro Video).
 11. **Freigabe**: Der Creator hat am 30.11.2026 ausdrücklich erlaubt, **bis einschließlich 09.01.2027** alles ohne Nachfrage zu posten. Danach: nur Entwurf anlegen und Freigabe erfragen.
 12. **Benachrichtigen**: dem Creator per Nachricht Titel, Termin und Text melden.

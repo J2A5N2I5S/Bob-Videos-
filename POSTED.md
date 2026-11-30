@@ -11,4 +11,5 @@
 | 02.12.2026 12:00 | Traum-Springer (71,2 s) | Bob_Traum_Springer.mp4 | 59203240-bfa4-4fbc-aa87-b02911873bef |
 | 02.12.2026 17:00 | Tiere sprechen (80,4 s) | Bob_Tiere_sprechen.mp4 | 76568fa4-be91-428f-b76a-8f130dd2e827 |
 
-Nächster freier Slot: 02.12.2026 19:00
+Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
+Nächster freier Slot: 01.12.2026 09:00
