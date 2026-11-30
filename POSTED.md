@@ -9,5 +9,6 @@
 | 01.12.2026 17:00 | Schatten kündigt (61,7 s) | Bob_Schatten_kuendigt.mp4 | 595820d5-2789-48c5-ba00-c7c5d5787cc6 |
 | 01.12.2026 19:00 | Zeit anhalten (66,6 s) | Bob_Zeit_anhalten.mp4 | 0a1d8d01-ee02-47ee-a2c9-028d1f6cb1d9 |
 | 02.12.2026 12:00 | Traum-Springer (71,2 s) | Bob_Traum_Springer.mp4 | 59203240-bfa4-4fbc-aa87-b02911873bef |
+| 02.12.2026 17:00 | Tiere sprechen (80,4 s) | Bob_Tiere_sprechen.mp4 | 76568fa4-be91-428f-b76a-8f130dd2e827 |
 
-Nächster freier Slot: 02.12.2026 17:00
+Nächster freier Slot: 02.12.2026 19:00

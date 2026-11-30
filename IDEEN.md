@@ -2,7 +2,7 @@
 
 - [x] Was wäre, wenn die Zeit jedes Mal stehen bleibt, wenn du die Luft anhältst? (Idee des Creators) → gepostet 01.12.2026 19:00
 - [x] Was wäre, wenn du jede Nacht im Traum eines anderen aufwachst? → gepostet 02.12.2026 12:00
-- [ ] Was wäre, wenn Tiere plötzlich sprechen könnten – und alle Geheimnisse ausplaudern?
+- [x] Was wäre, wenn Tiere plötzlich sprechen könnten – und alle Geheimnisse ausplaudern? → gepostet 02.12.2026 17:00
 - [ ] Was wäre, wenn du jedes Mal schrumpfst, wenn du lügst?
 - [ ] Was wäre, wenn die Schwerkraft jeden Tag für 10 Sekunden ausfällt?
 - [ ] Was wäre, wenn dein Handy deine Gedanken postet?
