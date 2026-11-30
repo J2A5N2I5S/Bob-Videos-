@@ -5,7 +5,8 @@ Language: **English** (voice, captions, signs, post text). Style: bright 3D bloc
 The creator works only on a phone. Messages to him are in **German**.
 
 ## Approval
-On 30.11.2026 the creator explicitly asked to post **3–5 videos every day** on this channel and allowed pushing the videos to this public repo to host them for Buffer. Post publicly without asking. Notify him in German after each scheduled post (title + time).
+On 30.11.2026 the creator explicitly asked to post **3–5 videos every day** on this channel and allowed pushing the videos to this public repo to host them for Buffer. He gave permission to upload and post without asking **until the channel reaches 10,000 followers**. Each run first checks the follower count (vidIQ `vidiq_tiktok_profile` for `rule.city5`); once it is **≥ 10,000**, stop scheduling: render at most as drafts (Buffer `saveToDraft`) and ask him in German whether to continue. If the count can't be read, continue and mention it in the message. Notify him in German after each scheduled post (title + time).
+His goal is to **earn money** (TikTok Creator Rewards): every video must be **longer than 1 minute** – never post anything shorter than 61 s.
 
 ## Quality rules
 - Every video **at least 61 s** (Creator Rewards limit). Aim for 62–68 s.
