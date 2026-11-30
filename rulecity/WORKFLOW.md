@@ -26,7 +26,7 @@ His goal is to **earn money** (TikTok Creator Rewards): every video must be **lo
 6. **Sound**: `sfx.py` (synth beat + whooshes, beeps, boings, thuds, siren); set the SFX times for the new story. Mix: voice 1.0 + sfx 0.9, `alimiter`.
 7. **Host**: copy to `videos/RCxx_<Name>.mp4`, commit, `git -c push.negotiate=true push`, URL `https://raw.githubusercontent.com/J2A5N2I5S/Bob-Videos-/<COMMIT-SHA>/rulecity/videos/<file>.mp4` (always the commit SHA). Check with `curl -sI` that it returns 200.
 8. **Schedule** with Buffer `create_post`: `schedulingType=automatic`, `mode=customScheduled`, `metadata.tiktok.isAiGenerated=true`, `metadata.tiktok.title` = hook, text = hook + emoji + "What would you do? 👇" + 5 hashtags (#animation #storytime #whatif #fyp + 1 topic tag).
-9. **Slots** (Europe/Berlin, US audience): **15:00, 20:00, 23:00, 01:00** – 4 per day, never two in one slot; check `POSTED.md` and Buffer `list_posts` (status scheduled). Buffer free plan: max **10 scheduled posts** at once.
+9. **Slots** (Europe/Berlin, US audience): **Sprint 01.–07.12.2026 (creator's request on 30.11.): 6 per day – 13:00, 15:00, 18:00, 20:00, 23:00, 01:00 (next day); last sprint slot 08.12. 01:00.** Before and after the sprint: **15:00, 20:00, 23:00, 01:00** – 4 per day. Never two in one slot; check `POSTED.md` and Buffer `list_posts` (status scheduled). Buffer free plan: max **10 scheduled posts** at once.
 10. **Log** in `POSTED.md` (date, slot, title, Buffer post id, commit), commit + push.
 11. **Notify** the creator in German: title, time, short text.
 
