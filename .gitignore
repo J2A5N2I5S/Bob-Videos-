@@ -6,3 +6,4 @@ engine/video*.mp4
 engine/audio*.wav
 engine/vo*/*.wav
 engine/vo*/*.npy
+engine/sheet*.png
