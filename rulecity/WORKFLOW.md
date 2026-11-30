@@ -29,3 +29,11 @@ His goal is to **earn money** (TikTok Creator Rewards): every video must be **lo
 9. **Slots** (Europe/Berlin, US audience): **15:00, 20:00, 23:00, 01:00** – 4 per day, never two in one slot; check `POSTED.md` and Buffer `list_posts` (status scheduled). Buffer free plan: max **10 scheduled posts** at once.
 10. **Log** in `POSTED.md` (date, slot, title, Buffer post id, commit), commit + push.
 11. **Notify** the creator in German: title, time, short text.
+
+## Engine update (RC02+): one folder per video
+- Each new video lives in `engine/rc<NN>/`: `shots.js` (imports helpers from `../kit.js`, exports `SHOTS`, `TOTAL`, optional `ENDTEXT` e.g. 'FOLLOW FOR PART 3!'), `words.json` (from the transcription, tags like `[excited]` removed), `sfx.json`.
+- `S(t0, t1, build)` in these files passes **absolute** time T to `update(T)`; popups use absolute `t0`.
+- Stills: `VID=rc03 node render.mjs stills 1,5,9` (→ `rc03/stills/`). Video: `VID=rc03 node render.mjs video 0 30.6 rc03/parts/a.mp4`.
+- Sound: `python3 sfx2.py rc03` (reads `rc03/sfx.json`: music segments, cut whooshes, events). Mix: **voice 1.5 + sfx 0.42** + `alimiter` (voice ~8 dB above the bed).
+- Build outputs (parts, stills, mp3/wav/mp4) are git-ignored; only the final `videos/RCxx_*.mp4` is committed.
+- Free "tiny world" trick: put normal-size props in a group scaled ×4.5 so a character looks shrunk (see rc03).
