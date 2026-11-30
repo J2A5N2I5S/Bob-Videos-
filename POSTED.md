@@ -7,5 +7,6 @@
 | 30.11.2026 20:00 | Spiegelbild 5 Sekunden voraus | Bob_Spiegelbild.mp4 | 02d262ce-19dc-46b0-821c-c5550cd840b8 |
 | 01.12.2026 12:00 | Zahl über dem Kopf | Bob_Zahl_ueber_dem_Kopf.mp4 | 655418b7-26cd-4a75-be18-1f7b87ad4388 |
 | 01.12.2026 17:00 | Schatten kündigt (61,7 s) | Bob_Schatten_kuendigt.mp4 | 595820d5-2789-48c5-ba00-c7c5d5787cc6 |
+| 01.12.2026 19:00 | Zeit anhalten (66,6 s) | Bob_Zeit_anhalten.mp4 | 0a1d8d01-ee02-47ee-a2c9-028d1f6cb1d9 |
 
-Nächster freier Slot: 01.12.2026 19:00
+Nächster freier Slot: 02.12.2026 12:00

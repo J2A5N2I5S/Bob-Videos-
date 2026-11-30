@@ -1,6 +1,6 @@
 # Ideen-Warteschlange (oben = als Nächstes)
 
-- [ ] Was wäre, wenn die Zeit jedes Mal stehen bleibt, wenn du die Luft anhältst? (Idee des Creators)
+- [x] Was wäre, wenn die Zeit jedes Mal stehen bleibt, wenn du die Luft anhältst? (Idee des Creators) → gepostet 01.12.2026 19:00
 - [ ] Was wäre, wenn du jede Nacht im Traum eines anderen aufwachst?
 - [ ] Was wäre, wenn Tiere plötzlich sprechen könnten – und alle Geheimnisse ausplaudern?
 - [ ] Was wäre, wenn du jedes Mal schrumpfst, wenn du lügst?
@@ -22,3 +22,4 @@
 - [ ] Was wäre, wenn du nur noch rückwärts laufen könntest?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
+(30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
