@@ -6,7 +6,7 @@
 - [x] Was wäre, wenn du jede Nacht im Traum eines anderen aufwachst? → gepostet 02.12.2026 12:00
 - [x] Was wäre, wenn Tiere plötzlich sprechen könnten – und alle Geheimnisse ausplaudern? → gepostet 02.12.2026 17:00
 - [x] Was wäre, wenn du jedes Mal schrumpfst, wenn du lügst? → gepostet 01.12.2026 15:00
-- [ ] Was wäre, wenn die Schwerkraft jeden Tag für 10 Sekunden ausfällt?
+- [x] Was wäre, wenn die Schwerkraft jeden Tag für 10 Sekunden ausfällt? → gepostet 01.12.2026 21:00
 - [ ] Was wäre, wenn dein Handy deine Gedanken postet?
 - [ ] Was wäre, wenn jeder Mensch nur noch 100 Wörter am Tag sprechen darf?
 - [ ] Was wäre, wenn du deine Erinnerungen verkaufen könntest?
