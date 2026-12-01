@@ -1,13 +1,13 @@
 # Ideen-Warteschlange (oben = als Nächstes)
 
 - [x] Was wäre, wenn dein Spiegelbild aus dem Spiegel steigt? – Spiegelbild TEIL 2 (Fortsetzung, weil „Spiegelbild“ mit 234 Aufrufen klar das stärkste Video war) → gepostet 01.12.2026 09:00
-- [ ] Spiegelbild TEIL 3: Das zwinkernde Spiegelbild ist zurück (Fortsetzung, falls Teil 2 gut läuft)
+- [ ] Spiegelbild TEIL 3: Das zwinkernde Spiegelbild ist zurück (Fortsetzung, falls Teil 2 gut läuft – erst nach Statistik-Check um 07:37 nehmen)
 - [x] Was wäre, wenn die Zeit jedes Mal stehen bleibt, wenn du die Luft anhältst? (Idee des Creators) → gepostet 01.12.2026 19:00
 - [x] Was wäre, wenn du jede Nacht im Traum eines anderen aufwachst? → gepostet 02.12.2026 12:00
 - [x] Was wäre, wenn Tiere plötzlich sprechen könnten – und alle Geheimnisse ausplaudern? → gepostet 02.12.2026 17:00
 - [x] Was wäre, wenn du jedes Mal schrumpfst, wenn du lügst? → gepostet 01.12.2026 15:00
 - [x] Was wäre, wenn die Schwerkraft jeden Tag für 10 Sekunden ausfällt? → gepostet 01.12.2026 21:00
-- [ ] Was wäre, wenn dein Handy deine Gedanken postet?
+- [x] Was wäre, wenn dein Handy deine Gedanken postet? → gepostet 02.12.2026 09:00
 - [ ] Was wäre, wenn jeder Mensch nur noch 100 Wörter am Tag sprechen darf?
 - [ ] Was wäre, wenn du deine Erinnerungen verkaufen könntest?
 - [ ] Was wäre, wenn Hausaufgaben lebendig wären und zurückschlagen?
