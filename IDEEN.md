@@ -1,5 +1,7 @@
 # Ideen-Warteschlange (oben = als Nächstes)
 
+- [x] Was wäre, wenn dein Spiegelbild aus dem Spiegel steigt? – Spiegelbild TEIL 2 (Fortsetzung, weil „Spiegelbild“ mit 234 Aufrufen klar das stärkste Video war) → gepostet 01.12.2026 09:00
+- [ ] Spiegelbild TEIL 3: Das zwinkernde Spiegelbild ist zurück (Fortsetzung, falls Teil 2 gut läuft)
 - [x] Was wäre, wenn die Zeit jedes Mal stehen bleibt, wenn du die Luft anhältst? (Idee des Creators) → gepostet 01.12.2026 19:00
 - [x] Was wäre, wenn du jede Nacht im Traum eines anderen aufwachst? → gepostet 02.12.2026 12:00
 - [x] Was wäre, wenn Tiere plötzlich sprechen könnten – und alle Geheimnisse ausplaudern? → gepostet 02.12.2026 17:00
@@ -23,3 +25,4 @@
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
+(01.12.2026 07:37: Statistik – Spiegelbild 234 Aufrufe, Keiner arbeitet 18, Kein Geld < 17 → Spiegelbild Teil 2 gemacht.)
