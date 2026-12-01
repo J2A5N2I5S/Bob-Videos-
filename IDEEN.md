@@ -9,7 +9,7 @@
 - [x] Was wäre, wenn die Schwerkraft jeden Tag für 10 Sekunden ausfällt? → gepostet 01.12.2026 21:00
 - [x] Was wäre, wenn dein Handy deine Gedanken postet? → gepostet 02.12.2026 09:00
 - [x] Was wäre, wenn jeder Mensch nur noch 100 Wörter am Tag sprechen darf? → gepostet 02.12.2026 15:00
-- [ ] Was wäre, wenn du deine Erinnerungen verkaufen könntest?
+- [x] Was wäre, wenn du deine Erinnerungen verkaufen könntest? → gepostet 02.12.2026 19:00
 - [ ] Was wäre, wenn Hausaufgaben lebendig wären und zurückschlagen?
 - [ ] Was wäre, wenn du jeden Morgen in einem anderen Land aufwachst?
 - [ ] Was wäre, wenn deine Katze heimlich die Welt regiert?
