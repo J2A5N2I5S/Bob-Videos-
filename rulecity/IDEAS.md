@@ -2,8 +2,8 @@
 
 - [x] Town of Runners – Part 2: Tim is caught between two towns (stopping costs $1000 on one side, running on the other) – he invents a third way (crawling? jumping? skating?) and the police of both towns chase him
 - [x] In a town where every lie makes you 1 cm shorter
-- [ ] In a town where you must say everything you think out loud
-- [ ] In a town where the floor is lava every day at noon
+- [x] In a town where you must say everything you think out loud
+- [x] In a town where the floor is lava every day at noon
 - [ ] In a town where your age resets when you sneeze
 - [ ] In a town where gravity switches off for 10 seconds every hour
 - [ ] In a town where you can only walk backwards

@@ -37,3 +37,5 @@ His goal is to **earn money** (TikTok Creator Rewards): every video must be **lo
 - Sound: `python3 sfx2.py rc03` (reads `rc03/sfx.json`: music segments, cut whooshes, events). Mix: **voice 1.5 + sfx 0.42** + `alimiter` (voice ~8 dB above the bed).
 - Build outputs (parts, stills, mp3/wav/mp4) are git-ignored; only the final `videos/RCxx_*.mp4` is committed.
 - Free "tiny world" trick: put normal-size props in a group scaled ×4.5 so a character looks shrunk (see rc03).
+- Contact sheet of chosen stills in fixed order: `./tile.sh rc05 rc05/sheet.png 3 6.5 9` (stills must exist; avoids glob ordering).
+- Camera tip: the frame is narrow (9:16) – keep dialogue cameras ~12–20 units away, and make sure raised arms don't cover faces.
