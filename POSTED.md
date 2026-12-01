@@ -7,10 +7,11 @@
 | 30.11.2026 20:00 | Spiegelbild 5 Sekunden voraus | Bob_Spiegelbild.mp4 | 02d262ce-19dc-46b0-821c-c5550cd840b8 |
 | 01.12.2026 09:00 | Spiegelbild Teil 2 (82,2 s) | Bob_Spiegelbild_Teil2.mp4 | fdd6005c-d1a9-42cb-ac3e-1d587ba9b963 |
 | 01.12.2026 12:00 | Zahl über dem Kopf | Bob_Zahl_ueber_dem_Kopf.mp4 | 655418b7-26cd-4a75-be18-1f7b87ad4388 |
+| 01.12.2026 15:00 | Lügen lässt dich schrumpfen (85,7 s) | Bob_Luegen_schrumpfen.mp4 | 70ec94fb-bb0a-43e5-87e0-964db769e5c0 |
 | 01.12.2026 17:00 | Schatten kündigt (61,7 s) | Bob_Schatten_kuendigt.mp4 | 595820d5-2789-48c5-ba00-c7c5d5787cc6 |
 | 01.12.2026 19:00 | Zeit anhalten (66,6 s) | Bob_Zeit_anhalten.mp4 | 0a1d8d01-ee02-47ee-a2c9-028d1f6cb1d9 |
 | 02.12.2026 12:00 | Traum-Springer (71,2 s) | Bob_Traum_Springer.mp4 | 59203240-bfa4-4fbc-aa87-b02911873bef |
 | 02.12.2026 17:00 | Tiere sprechen (80,4 s) | Bob_Tiere_sprechen.mp4 | 76568fa4-be91-428f-b76a-8f130dd2e827 |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
-Nächster freier Slot: 01.12.2026 15:00
+Nächster freier Slot: 01.12.2026 21:00
