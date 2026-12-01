@@ -9,3 +9,5 @@
 | 2026-12-01 | 15:00 | RC05 In a town where you have to say every thought out loud (Leo & Mia, 63.9 s) | 6b0e63570da1630b29cb0657 | 0bb7e81 |
 | 2026-12-01 | 18:00 | RC06 In a town where your age changes every time you sneeze (Ava, race, 67.0 s) | 6b0e9a4e7fc55e7fa22e91ca | e3e019d |
 | 2026-12-01 | 20:00 | RC07 In a town where gravity switches off for 10 seconds every hour (Sam the delivery kid, 67.4 s) | 6b0e9aae7fc55e7fa22ecd8d | a03e0df |
+| 2026-12-01 | 23:00 | RC08 In a town where you can only walk backwards (Felix saves a stroller, becomes mayor, 70.0 s) | 6b0ed250f13d150927e606f8 | 528536b |
+| 2026-12-02 | 01:00 | RC09 In a town where laughing costs $100 (Ollie, the Laugh Collector, millionaire duck, 77.0 s) | 6b0ed3bc4968de5e5a526838 | e87f276 |
