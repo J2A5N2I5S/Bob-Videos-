@@ -13,7 +13,8 @@
 | 01.12.2026 21:00 | Schwerkraft fällt 10 s aus (86,6 s) | Bob_Schwerkraft.mp4 | e51a9816-df2a-465b-827e-4c9eb14096e6 |
 | 02.12.2026 09:00 | Handy postet Gedanken (88,8 s) | Bob_Handy_Gedanken.mp4 | 9e623121-7e23-432b-b8a4-277e5765215a |
 | 02.12.2026 12:00 | Traum-Springer (71,2 s) | Bob_Traum_Springer.mp4 | 59203240-bfa4-4fbc-aa87-b02911873bef |
+| 02.12.2026 15:00 | 100 Wörter am Tag (85,3 s) | Bob_100_Woerter.mp4 | 7170adba-9082-435a-a5a5-618160784e11 |
 | 02.12.2026 17:00 | Tiere sprechen (80,4 s) | Bob_Tiere_sprechen.mp4 | 76568fa4-be91-428f-b76a-8f130dd2e827 |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
-Nächster freier Slot: 02.12.2026 15:00
+Nächster freier Slot: 02.12.2026 19:00

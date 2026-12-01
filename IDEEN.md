@@ -8,7 +8,7 @@
 - [x] Was wäre, wenn du jedes Mal schrumpfst, wenn du lügst? → gepostet 01.12.2026 15:00
 - [x] Was wäre, wenn die Schwerkraft jeden Tag für 10 Sekunden ausfällt? → gepostet 01.12.2026 21:00
 - [x] Was wäre, wenn dein Handy deine Gedanken postet? → gepostet 02.12.2026 09:00
-- [ ] Was wäre, wenn jeder Mensch nur noch 100 Wörter am Tag sprechen darf?
+- [x] Was wäre, wenn jeder Mensch nur noch 100 Wörter am Tag sprechen darf? → gepostet 02.12.2026 15:00
 - [ ] Was wäre, wenn du deine Erinnerungen verkaufen könntest?
 - [ ] Was wäre, wenn Hausaufgaben lebendig wären und zurückschlagen?
 - [ ] Was wäre, wenn du jeden Morgen in einem anderen Land aufwachst?
