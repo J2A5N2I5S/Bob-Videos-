@@ -17,3 +17,4 @@ rulecity/engine/rc*/*.wav
 rulecity/engine/rc*/*.mp3
 rulecity/engine/rc*/*.png
 rulecity/engine/rc*/*.log
+rulecity/engine/rc*/list.txt
