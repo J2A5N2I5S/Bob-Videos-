@@ -4,8 +4,8 @@
 - [x] In a town where every lie makes you 1 cm shorter
 - [x] In a town where you must say everything you think out loud
 - [x] In a town where the floor is lava every day at noon
-- [ ] In a town where your age resets when you sneeze
-- [ ] In a town where gravity switches off for 10 seconds every hour
+- [x] In a town where your age resets when you sneeze
+- [x] In a town where gravity switches off for 10 seconds every hour
 - [ ] In a town where you can only walk backwards
 - [ ] In a town where laughing costs $100
 - [ ] In a town where everyone swaps bodies at midnight

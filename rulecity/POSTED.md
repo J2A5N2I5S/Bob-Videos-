@@ -7,3 +7,5 @@
 | 2026-11-30 | 23:00 | RC03 In a town where every lie makes you 1 cm shorter (Max) | 6b0d66009a70944e1abd24d7 | 72514cc |
 | 2026-12-01 | 13:00 | RC04 In a town where the floor turns into lava every day at noon (Zoe, 63.6 s) | 6b0e6249ea667602cb9066a0 | 0c95b0d |
 | 2026-12-01 | 15:00 | RC05 In a town where you have to say every thought out loud (Leo & Mia, 63.9 s) | 6b0e63570da1630b29cb0657 | 0bb7e81 |
+| 2026-12-01 | 18:00 | RC06 In a town where your age changes every time you sneeze (Ava, race, 67.0 s) | 6b0e9a4e7fc55e7fa22e91ca | e3e019d |
+| 2026-12-01 | 20:00 | RC07 In a town where gravity switches off for 10 seconds every hour (Sam the delivery kid, 67.4 s) | 6b0e9aae7fc55e7fa22ecd8d | a03e0df |
