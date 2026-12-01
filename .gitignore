@@ -19,3 +19,4 @@ rulecity/engine/rc*/*.png
 rulecity/engine/rc*/*.log
 rulecity/engine/rc*/list.txt
 rulecity/engine/rc*/chk/
+engine/render*.log
