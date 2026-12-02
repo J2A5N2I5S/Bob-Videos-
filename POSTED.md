@@ -20,6 +20,7 @@
 | 03.12.2026 09:00 | Jeden Morgen anderes Land (79,5 s) | Bob_Jeden_Morgen_anderes_Land.mp4 | adf33702-c5fb-4fde-8d6b-8c068ef40c03 |
 | 03.12.2026 12:00 | Katze regiert die Welt (75,6 s) | Bob_Katze_regiert_Welt.mp4 | 75296949-6e1c-40fe-80da-2a885100fd73 |
 | 03.12.2026 15:00 | Farben verschwinden (78,7 s) | Bob_Farben_verschwinden.mp4 | 5d649091-68e7-43c9-a828-b7b151ea1dca |
+| 03.12.2026 17:00 | Jüngeres Ich (80,9 s) | Bob_Juengeres_Ich.mp4 | 8ba8f4c3-8c63-4097-8017-102fb1a42c0b |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
-Nächster freier Slot: 03.12.2026 17:00
+Nächster freier Slot: 03.12.2026 19:00
