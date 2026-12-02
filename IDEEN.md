@@ -11,7 +11,7 @@
 - [x] Was wäre, wenn jeder Mensch nur noch 100 Wörter am Tag sprechen darf? → gepostet 02.12.2026 15:00
 - [x] Was wäre, wenn du deine Erinnerungen verkaufen könntest? → gepostet 02.12.2026 19:00
 - [x] Was wäre, wenn Hausaufgaben lebendig wären und zurückschlagen? → gepostet 02.12.2026 21:00
-- [ ] Was wäre, wenn du jeden Morgen in einem anderen Land aufwachst?
+- [x] Was wäre, wenn du jeden Morgen in einem anderen Land aufwachst? → gepostet 03.12.2026 09:00
 - [ ] Was wäre, wenn deine Katze heimlich die Welt regiert?
 - [ ] Was wäre, wenn Farben verschwinden – eine nach der anderen?
 - [ ] Was wäre, wenn du dein jüngeres Ich für einen Tag triffst?

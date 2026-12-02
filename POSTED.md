@@ -17,6 +17,7 @@
 | 02.12.2026 17:00 | Tiere sprechen (80,4 s) | Bob_Tiere_sprechen.mp4 | 76568fa4-be91-428f-b76a-8f130dd2e827 |
 | 02.12.2026 19:00 | Erinnerungen verkaufen (91,4 s) | Bob_Erinnerungen_verkaufen.mp4 | 3725e951-dca6-45b4-b197-15228fec1ef2 |
 | 02.12.2026 21:00 | Hausaufgaben lebendig (76,7 s) | Bob_Hausaufgaben_lebendig.mp4 | 8eb6a35d-9f52-4525-92a6-156f9e013c7e |
+| 03.12.2026 09:00 | Jeden Morgen anderes Land (79,5 s) | Bob_Jeden_Morgen_anderes_Land.mp4 | adf33702-c5fb-4fde-8d6b-8c068ef40c03 |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
-Nächster freier Slot: 03.12.2026 09:00
+Nächster freier Slot: 03.12.2026 12:00
