@@ -16,3 +16,4 @@
 | 2026-12-02 | 18:00 | RC12 In a town where the richest person is the one who sleeps the most (Benny the insomniac, mayor's golden bed, 71.6 s) | 6b0febaa9081ee1211d58212 | 26493d6 |
 | 2026-12-02 | 20:00 | RC13 In a town where grandmas are the police (Kai the skater, Grandma Rose is his grandma, 64.4 s) | 6b0fee0929a622a20f4e444c | e613111 |
 | 2026-12-02 | 23:00 | RC14 In a town where you shrink every time you get angry (Hugo the grump, cat chase, tiny city, grandpa is mayor, 67.8 s) | 6b102475b043269991399ff8 | 2669d31 |
+| 2026-12-03 | 01:00 | RC15 In a town where it rains money once a year (Lily's vacuum rocket, money cloud printer, mayor prints fake money, 64.4 s) | 6b10258cf0480a8d700948bb | 37815ca |

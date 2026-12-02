@@ -13,7 +13,7 @@
 - [x] In a town where the richest person is the one who sleeps the most
 - [x] In a town where grandmas are the police
 - [x] In a town where you shrink every time you get angry
-- [ ] In a town where it rains money once a year
+- [x] In a town where it rains money once a year
 - [ ] In a town where you get a superpower for 1 minute on your birthday
 - [ ] In a town where kids rule and adults go to school
 - [ ] In a town where shouting makes you fly
