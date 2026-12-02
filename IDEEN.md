@@ -10,7 +10,7 @@
 - [x] Was wäre, wenn dein Handy deine Gedanken postet? → gepostet 02.12.2026 09:00
 - [x] Was wäre, wenn jeder Mensch nur noch 100 Wörter am Tag sprechen darf? → gepostet 02.12.2026 15:00
 - [x] Was wäre, wenn du deine Erinnerungen verkaufen könntest? → gepostet 02.12.2026 19:00
-- [ ] Was wäre, wenn Hausaufgaben lebendig wären und zurückschlagen?
+- [x] Was wäre, wenn Hausaufgaben lebendig wären und zurückschlagen? → gepostet 02.12.2026 21:00
 - [ ] Was wäre, wenn du jeden Morgen in einem anderen Land aufwachst?
 - [ ] Was wäre, wenn deine Katze heimlich die Welt regiert?
 - [ ] Was wäre, wenn Farben verschwinden – eine nach der anderen?
@@ -26,3 +26,4 @@
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
 (01.12.2026 07:37: Statistik – Spiegelbild 234 Aufrufe, Keiner arbeitet 18, Kein Geld < 17 → Spiegelbild Teil 2 gemacht.)
+(02.12.2026 07:37: Statistik – alle Bob-Videos liegen eng beieinander (Zahl über dem Kopf 260, Schatten 249, Lügen 240, Spiegelbild 239, Zeit 235, Schwerkraft 229, Spiegelbild Teil 2 228) → kein Thema deutlich stärker, keine Fortsetzung eingeschoben.)
