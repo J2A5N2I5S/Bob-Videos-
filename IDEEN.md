@@ -15,7 +15,7 @@
 - [x] Was wäre, wenn deine Katze heimlich die Welt regiert? → gepostet 03.12.2026 12:00
 - [x] Was wäre, wenn Farben verschwinden – eine nach der anderen? → gepostet 03.12.2026 15:00
 - [x] Was wäre, wenn du dein jüngeres Ich für einen Tag triffst? → gepostet 03.12.2026 17:00
-- [ ] Was wäre, wenn jeder Sturz dich 1 Jahr jünger macht? (Bob-Universum, Kevin als Gegenspieler)
+- [x] Was wäre, wenn jeder Sturz dich 1 Jahr jünger macht? (Bob-Universum, Kevin als Gegenspieler) → gepostet 03.12.2026 19:00
 - [ ] Was wäre, wenn das Internet einen Tag lang weg ist?
 - [ ] Was wäre, wenn du alles hörst, was Leute über dich denken?
 - [ ] Was wäre, wenn Monster unter dem Bett Angst vor Kindern hätten?
