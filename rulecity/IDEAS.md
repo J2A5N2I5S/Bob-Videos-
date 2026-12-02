@@ -8,8 +8,8 @@
 - [x] In a town where gravity switches off for 10 seconds every hour
 - [x] In a town where you can only walk backwards
 - [x] In a town where laughing costs $100
-- [ ] In a town where everyone swaps bodies at midnight
-- [ ] In a town where you have to dance whenever music plays
+- [x] In a town where everyone swaps bodies at midnight
+- [x] In a town where you have to dance whenever music plays
 - [ ] In a town where the richest person is the one who sleeps the most
 - [ ] In a town where grandmas are the police
 - [ ] In a town where you shrink every time you get angry

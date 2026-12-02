@@ -11,3 +11,5 @@
 | 2026-12-01 | 20:00 | RC07 In a town where gravity switches off for 10 seconds every hour (Sam the delivery kid, 67.4 s) | 6b0e9aae7fc55e7fa22ecd8d | a03e0df |
 | 2026-12-01 | 23:00 | RC08 In a town where you can only walk backwards (Felix saves a stroller, becomes mayor, 70.0 s) | 6b0ed250f13d150927e606f8 | 528536b |
 | 2026-12-02 | 01:00 | RC09 In a town where laughing costs $100 (Ollie, the Laugh Collector, millionaire duck, 77.0 s) | 6b0ed3bc4968de5e5a526838 | e87f276 |
+| 2026-12-02 | 13:00 | RC10 In a town where everyone swaps bodies at midnight (Nora becomes a pigeon, can still fly, 62.4 s) | 6b0fb37a5cc14d2c86cd2519 | bfbecdf |
+| 2026-12-02 | 15:00 | RC11 In a town where you have to dance whenever music plays (Jay's music box, conga chase, radio tower, 64.6 s) | 6b0fb4c7c64318af5272570b | 0ad345f |
