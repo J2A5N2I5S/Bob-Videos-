@@ -15,7 +15,7 @@
 - [x] In a town where you shrink every time you get angry
 - [x] In a town where it rains money once a year
 - [x] In a town where your phone battery is your life (0% = you freeze) – RC16
-- [ ] In a town where you get a superpower for 1 minute on your birthday
+- [x] In a town where you get a superpower for 1 minute on your birthday – RC17
 - [ ] In a town where kids rule and adults go to school
 - [ ] In a town where shouting makes you fly
 - [ ] In a town where every door leads to a random place
