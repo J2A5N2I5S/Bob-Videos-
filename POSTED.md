@@ -17,11 +17,12 @@
 | 02.12.2026 17:00 | Tiere sprechen (80,4 s) | Bob_Tiere_sprechen.mp4 | 76568fa4-be91-428f-b76a-8f130dd2e827 |
 | 02.12.2026 19:00 | Erinnerungen verkaufen (91,4 s) | Bob_Erinnerungen_verkaufen.mp4 | 3725e951-dca6-45b4-b197-15228fec1ef2 |
 | 02.12.2026 21:00 | Hausaufgaben lebendig (76,7 s) | Bob_Hausaufgaben_lebendig.mp4 | 8eb6a35d-9f52-4525-92a6-156f9e013c7e |
-| 03.12.2026 09:00 | Jeden Morgen anderes Land (79,5 s) | Bob_Jeden_Morgen_anderes_Land.mp4 | adf33702-c5fb-4fde-8d6b-8c068ef40c03 |
-| 03.12.2026 12:00 | Katze regiert die Welt (75,6 s) | Bob_Katze_regiert_Welt.mp4 | 75296949-6e1c-40fe-80da-2a885100fd73 |
-| 03.12.2026 15:00 | Farben verschwinden (78,7 s) | Bob_Farben_verschwinden.mp4 | 5d649091-68e7-43c9-a828-b7b151ea1dca |
-| 03.12.2026 17:00 | Jüngeres Ich (80,9 s) | Bob_Juengeres_Ich.mp4 | 8ba8f4c3-8c63-4097-8017-102fb1a42c0b |
-| 03.12.2026 19:00 | Sturz macht jünger (83,3 s) | Bob_Sturz_juenger.mp4 | ff6941ef-5be1-4f9b-9d67-f0244c45f0a1 |
+| 03.12.2026 18:00 | Jeden Morgen anderes Land (79,5 s) | Bob_Jeden_Morgen_anderes_Land.mp4 | adf33702-c5fb-4fde-8d6b-8c068ef40c03 |
+| 04.12.2026 17:00 | Katze regiert die Welt (75,6 s) | Bob_Katze_regiert_Welt.mp4 | 75296949-6e1c-40fe-80da-2a885100fd73 |
+| 05.12.2026 17:00 | Farben verschwinden (78,7 s) | Bob_Farben_verschwinden.mp4 | 5d649091-68e7-43c9-a828-b7b151ea1dca |
+| 06.12.2026 12:00 | Jüngeres Ich (80,9 s) | Bob_Juengeres_Ich.mp4 | 8ba8f4c3-8c63-4097-8017-102fb1a42c0b |
+| 06.12.2026 19:00 | Sturz macht jünger (83,3 s) | Bob_Sturz_juenger.mp4 | ff6941ef-5be1-4f9b-9d67-f0244c45f0a1 |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
-Nächster freier Slot: 03.12.2026 21:00
+Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
+Nächster freier Slot: 07.12.2026 09:00
