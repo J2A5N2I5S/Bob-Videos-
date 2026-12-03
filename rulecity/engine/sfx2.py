@@ -40,7 +40,18 @@ def grind(d): n=int(d*SR); return rng.standard_normal(n)*.5*(1+.5*np.sin(np.aran
 def ding(): n=int(1.0*SR); return (tone(1320,1.0)+.5*tone(1980,1.0))*env(n,.002,.3)
 def cheer(d): n=int(d*SR); x=rng.standard_normal(n); y=np.convolve(x,np.ones(30)/30,'same'); return y*np.minimum(1,np.arange(n)/SR/.3)*3
 def flap(d): n=int(d*SR); t=np.arange(n)/SR; return rng.standard_normal(n)*(np.sin(t*2*np.pi*11)>0)*.4
+def ice():
+    n=int(.6*SR); o=rng.standard_normal(n)*env(n,.001,.05)*.4
+    for f in (2400,3150,4200,5300): o+=tone(f,.6)[:n]*env(n,.001,.12)*.18
+    return o
+def zap(): n=int(.35*SR); t=np.arange(n)/SR; return (rng.standard_normal(n)*.5+np.sign(np.sin(2*np.pi*80*t))*.4)*env(n,.002,.12)*(.6+.4*np.sign(np.sin(2*np.pi*30*t)))
+def honk(): d=.32; t=np.arange(int(d*SR))/SR; return (tone(400,d,'sq')+tone(505,d,'sq'))*.5*np.minimum(1,t/.01)*np.minimum(1,(d-t)/.03)
+def crash(): n=int(.9*SR); return rng.standard_normal(n)*env(n,.001,.2)*.8+np.sin(2*np.pi*np.cumsum(np.linspace(110,40,n))/SR)*env(n,.002,.15)
+def charge(): d=.8; n=int(d*SR); t=np.arange(n)/SR; ph=np.cumsum(np.linspace(180,1300,n))/SR; return (2*(ph%1)-1)*.35*np.minimum(1,t/.05)*np.minimum(1,(d-t)/.05)
+def powerdown(): d=1.3; n=int(d*SR); t=np.arange(n)/SR; ph=np.cumsum(np.geomspace(700,50,n))/SR; return ((2*(ph%1)-1)*.3+np.sin(2*np.pi*ph*.5)*.4)*np.minimum(1,(d-t)/.1)
+def heart(): n=int(.5*SR); o=np.zeros(n); m=int(.15*SR); b=np.sin(2*np.pi*np.cumsum(np.linspace(80,40,m))/SR)*env(m,.003,.05); o[:m]+=b; o[int(.2*SR):int(.2*SR)+m]+=b*.8; return o*1.2
 F=dict(whoosh=whoosh,beep=beep,boing=boing,thud=thud,hit=hit,pop=pop,popup=popup,popdown=popdown,grow=grow,ding=ding)
+F.update(ice=ice,zap=zap,honk=honk,crash=crash,charge=charge,powerdown=powerdown,heart=heart)
 for c in C['cuts']: add(mix,c-.18,whoosh(),.18)
 for e in C['events']:
     k,t,g=e[0],e[1],e[2]
