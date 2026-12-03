@@ -25,6 +25,8 @@ His goal is to **earn money** (TikTok Creator Rewards): every video must be **lo
 **5. Script length/structure stays:** ≥ 61 s total (aim 62–68 s), ElevenLabs v4 tags; structure now: hook (flash-forward + shock line) → rule → 3–4 fast consequences → CTA 1 → main character breaks the rule → chase/action → CTA 2 → escape → twist (answers the hook's open loop) → question + "follow for part two".
 **Check:** in the 3× quality check also verify the first 3 s frame by frame (stills at 0.1, 0.8, 1.6, 2.5 s), that both CTA cards are visible and readable, and that no gap > 0.3 s exists in the voice (look at words.json).
 
+**Look (creator, 03.12.2026):** every video must look exactly like RC15 "Money Rain" – always render with this engine (`engine/kit.js`/`lib.js`, Fredoka popups, one-word captions, soft shadows). Never use a different renderer.
+
 ## Pipeline per video
 1. **Idea**: take the top open idea in `IDEAS.md`, move it to `POSTED.md` when scheduled.
 2. **Script**: short punchy sentences, ~60–64 s of speech, ElevenLabs v4 tags (`[excited]`, `[whispering]`, `[shocked]`, `[dramatic]`). Follow the **Retention rules** above (hook, no dead air, 2 CTAs, 1–2 slips of the tongue).
