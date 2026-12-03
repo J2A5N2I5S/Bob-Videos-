@@ -42,6 +42,8 @@ function overlay(T, o) {
     const size = fitSize(p.text, p.big ? 150 : 88, W * .9);
     strokeText(p.text, 0, 0, size, p.color, '#1a0a0a', .2); g.restore();
   }
+  if (o.cta) cta(T, o.cta);
+  if (o.punch) { const k = Math.max(0, 1 - (T - o.punch) / .18); if (k > 0) { g.save(); g.globalAlpha = k * .55; g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.restore(); } }
   if (o.endcard !== undefined && o.endcard >= 0) {
     const u = o.endcard; const s = (k) => Math.min(1, Math.max(0, k));
     const a = s(u / .25);
@@ -57,6 +59,35 @@ function overlay(T, o) {
       strokeText(EN ? 'Like & Follow' : 'Liken & Folgen', 35, 2, 52, '#fff', '#000', .1); g.restore();
     }
   }
+}
+// call-to-action card: o.cta = { kind: 'follow' | 'comment' | 'like', t0, text, sub }
+function cta(T, c) {
+  const u = T - c.t0; if (u < 0) return;
+  const a = Math.min(1, u / .2); const pop = u < .2 ? .5 + u / .2 * .6 : u < .3 ? 1.1 - (u - .2) : 1;
+  const pulse = 1 + Math.sin(u * 9) * .04;
+  g.save(); g.globalAlpha = a; g.translate(W / 2, H * .79); g.scale(pop * pulse, pop * pulse);
+  g.fillStyle = 'rgba(0,0,0,.62)'; roundRect(-320, -95, 640, 190, 38); g.fill();
+  g.strokeStyle = '#ffffff'; g.lineWidth = 5; roundRect(-320, -95, 640, 190, 38); g.stroke();
+  if (c.kind === 'comment') {
+    g.fillStyle = '#ffffff'; g.beginPath(); g.ellipse(-235, -8, 52, 42, 0, 0, 7); g.fill(); g.beginPath(); g.moveTo(-265, 22); g.lineTo(-285, 55); g.lineTo(-240, 30); g.fill();
+    g.fillStyle = '#111'; [-255, -235, -215].forEach(x => { g.beginPath(); g.arc(x, -8, 7, 0, 7); g.fill(); });
+  } else if (c.kind === 'like') {
+    g.fillStyle = '#ff2d55'; heart(-235, 0, 46);
+  } else {
+    g.fillStyle = '#ff2d55'; roundRect(-300, -45, 140, 90, 22); g.fill();
+    strokeText('+', -230, -2, 76, '#ffffff', '#ff2d55', 0);
+  }
+  const t1 = c.text || (c.kind === 'comment' ? 'COMMENT NOW!' : c.kind === 'like' ? 'TAP THE HEART!' : 'FOLLOW FOR MORE!');
+  strokeText(t1, 55, c.sub ? -28 : 0, fitSize(t1, 58, 400), '#ffffff', '#000', .12);
+  if (c.sub) strokeText(c.sub, 55, 40, fitSize(c.sub, 42, 400), '#ffd23a', '#000', .12);
+  // tapping hand
+  const tap = (u * 2.2) % 1; const hy = 70 + (tap < .3 ? -tap * 60 : -18 + (tap - .3) * 26);
+  g.font = '700 10px sans-serif';
+  g.translate(-215, hy); g.rotate(-.35);
+  g.fillStyle = '#ffe0bd'; g.strokeStyle = '#000'; g.lineWidth = 5;
+  roundRect(-16, -48, 32, 70, 14); g.fill(); g.stroke(); roundRect(-30, 0, 60, 62, 18); g.fill(); g.stroke();
+  if (tap < .3) { g.strokeStyle = 'rgba(255,255,255,.9)'; g.lineWidth = 6; g.beginPath(); g.arc(0, -55, 22 + tap * 80, 0, 7); g.stroke(); }
+  g.restore();
 }
 function roundRect(x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
 function heart(x, y, s) { g.beginPath(); g.moveTo(x, y + s * .9); g.bezierCurveTo(x - s * 1.6, y - s * .2, x - s * .7, y - s * 1.3, x, y - s * .45); g.bezierCurveTo(x + s * .7, y - s * 1.3, x + s * 1.6, y - s * .2, x, y + s * .9); g.fill(); }
