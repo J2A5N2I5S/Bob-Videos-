@@ -20,3 +20,4 @@
 | 03.12.2026 18:00 | Scheduled | RC16 In a town where your phone battery is your life (Zoe on 1%, phone booth socket, mayor drains the batteries, 70.0 s) | 6b10d003d3dcc50e95074a8a | da44953 |
 | 03.12.2026 23:00 | Scheduled | RC17 In a town where you get a superpower for 1 minute on your birthday (Theo lifts a runaway bus – invisible Grandma Edna did it, 67.4 s) | 6b1199d4615a08b78b3d7314 | a27a652 |
 | 04.12.2026 18:00 | Scheduled | RC18 In a town where kids rule and adults go to school (Bruno the truck driver, runaway ice cream truck, mayor is his daughter Lulu, 69.6 s) | 6b12562e55e39afb9a4d22f4 | 6dc6536 |
+| 04.12.2026 23:00 | Scheduled | RC19 In a town where shouting makes you fly (quiet librarian Nina shouts for the first time to save Grandpa Otto from a plane; the town's cheer makes everybody fly away, 70.8 s) | 6b12c6ac9968a0dd869b993d | 30c2d44 |
