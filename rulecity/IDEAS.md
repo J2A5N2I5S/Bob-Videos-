@@ -18,7 +18,7 @@
 - [x] In a town where you get a superpower for 1 minute on your birthday – RC17
 - [x] In a town where kids rule and adults go to school – RC18
 - [x] In a town where shouting makes you fly – RC19
-- [ ] In a town where every door leads to a random place
+- [x] In a town where every door leads to a random place – RC20
 - [ ] In a town where pets can vote
 - [ ] In a town where whoever is last in line becomes mayor
 
