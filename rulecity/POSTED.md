@@ -23,3 +23,4 @@
 | 04.12.2026 23:00 | Scheduled | RC19 In a town where shouting makes you fly (quiet librarian Nina shouts for the first time to save Grandpa Otto from a plane; the town's cheer makes everybody fly away, 70.8 s) | 6b12c6ac9968a0dd869b993d | 30c2d44 |
 | 06.12.2026 18:00 | Scheduled | RC20 In a town where every door leads to a random place (pizza guy Marco: desert, volcano, shark tank, lion chase – the lion ordered the pizza, 68.0 s) | 6b156a7f917a597febc9fe1e | d4411f6 |
 | 07.12.2026 18:00 | Scheduled | RC21 In a town where pets can vote (Biscuit the dog chases Mr. Grimm and the stolen ballot box – the dog becomes mayor, 68.0 s) | 6b164ad966486dea50a4efbe | 55f0205 |
+| 07.12.2026 23:00 | Scheduled | RC22 In a town where whoever is last in line becomes mayor (Max hides in a trash can, the line circles the whole town – Grandpa Lou is first and last, 69.0 s) | 6b16bc18d18794c597be1e89 | b034fc3 |

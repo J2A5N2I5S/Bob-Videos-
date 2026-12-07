@@ -20,6 +20,12 @@
 - [x] In a town where shouting makes you fly – RC19
 - [x] In a town where every door leads to a random place – RC20
 - [x] In a town where pets can vote – RC21
-- [ ] In a town where whoever is last in line becomes mayor
+- [x] In a town where whoever is last in line becomes mayor – RC22
+- [ ] In a town where every hug makes you swap jobs (a firefighter and a baby swap – twist: the baby is better at it)
+- [ ] In a town where the moon comes down every night and someone has to push it back up
+- [ ] In a town where your shadow does the opposite of what you do (Ella's shadow steals the mayor's cake)
+- [ ] In a town where it snows candy once a week – and the dentist is the richest man in town
+- [ ] In a town where you must sing instead of talking (a robber gets caught because he can't stop singing his plan)
+- [ ] In a town where your height changes with your grades (Noah fails one test and becomes a giant)
 
 After the list is done: invent new "In a town where …" ideas with lots of action, emotion and a twist.
