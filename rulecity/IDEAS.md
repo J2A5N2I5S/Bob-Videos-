@@ -19,7 +19,7 @@
 - [x] In a town where kids rule and adults go to school – RC18
 - [x] In a town where shouting makes you fly – RC19
 - [x] In a town where every door leads to a random place – RC20
-- [ ] In a town where pets can vote
+- [x] In a town where pets can vote – RC21
 - [ ] In a town where whoever is last in line becomes mayor
 
 After the list is done: invent new "In a town where …" ideas with lots of action, emotion and a twist.
