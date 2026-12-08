@@ -21,7 +21,7 @@
 - [x] In a town where every door leads to a random place – RC20
 - [x] In a town where pets can vote – RC21
 - [x] In a town where whoever is last in line becomes mayor – RC22
-- [ ] In a town where every hug makes you swap jobs (a firefighter and a baby swap – twist: the baby is better at it)
+- [x] In a town where every hug makes you swap jobs (a firefighter and a baby swap – twist: the baby is better at it) – RC23
 - [ ] In a town where the moon comes down every night and someone has to push it back up
 - [ ] In a town where your shadow does the opposite of what you do (Ella's shadow steals the mayor's cake)
 - [ ] In a town where it snows candy once a week – and the dentist is the richest man in town
