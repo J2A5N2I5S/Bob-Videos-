@@ -22,7 +22,9 @@
 | 05.12.2026 17:00 | Farben verschwinden (78,7 s) | Bob_Farben_verschwinden.mp4 | 5d649091-68e7-43c9-a828-b7b151ea1dca |
 | 06.12.2026 12:00 | Jüngeres Ich (80,9 s) | Bob_Juengeres_Ich.mp4 | 8ba8f4c3-8c63-4097-8017-102fb1a42c0b |
 | 06.12.2026 19:00 | Sturz macht jünger (83,3 s) | Bob_Sturz_juenger.mp4 | ff6941ef-5be1-4f9b-9d67-f0244c45f0a1 |
+| 09.12.2026 12:00 | Internet einen Tag weg (82,3 s) | Bob_Internet_weg.mp4 | cab384d4-374d-4594-b7ff-c666f4cae8c4 |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
 Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
-Nächster freier Slot: 07.12.2026 09:00
+Neustart 08.12.2026 (Creator): 3 Videos pro Tag, Läufe 07:37/10:37/13:37, Slots 12:00/17:00/19:00.
+Nächster freier Slot: 09.12.2026 17:00

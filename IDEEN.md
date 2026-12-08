@@ -16,7 +16,7 @@
 - [x] Was wäre, wenn Farben verschwinden – eine nach der anderen? → gepostet 03.12.2026 15:00
 - [x] Was wäre, wenn du dein jüngeres Ich für einen Tag triffst? → gepostet 03.12.2026 17:00
 - [x] Was wäre, wenn jeder Sturz dich 1 Jahr jünger macht? (Bob-Universum, Kevin als Gegenspieler) → gepostet 03.12.2026 19:00
-- [ ] Was wäre, wenn das Internet einen Tag lang weg ist?
+- [x] Was wäre, wenn das Internet einen Tag lang weg ist? → gepostet 09.12.2026 12:00
 - [ ] Was wäre, wenn du alles hörst, was Leute über dich denken?
 - [ ] Was wäre, wenn Monster unter dem Bett Angst vor Kindern hätten?
 - [ ] Was wäre, wenn Bob plötzlich unsichtbar wird – aber nur für Lena nicht?
