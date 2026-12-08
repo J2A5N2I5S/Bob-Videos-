@@ -25,3 +25,4 @@
 | 07.12.2026 18:00 | Scheduled | RC21 In a town where pets can vote (Biscuit the dog chases Mr. Grimm and the stolen ballot box – the dog becomes mayor, 68.0 s) | 6b164ad966486dea50a4efbe | 55f0205 |
 | 07.12.2026 23:00 | Scheduled | RC22 In a town where whoever is last in line becomes mayor (Max hides in a trash can, the line circles the whole town – Grandpa Lou is first and last, 69.0 s) | 6b16bc18d18794c597be1e89 | b034fc3 |
 | 08.12.2026 15:00 | Scheduled | RC23 In a town where every hug makes you swap jobs (chef/pilot, dentist/clown, grandma/bus; firefighter Frank hugs baby Pip – Pip becomes fire chief, Frank gets a nap, 72.5 s) | 6b179d84eec48920d0eda626 | f1ec456 |
+| 08.12.2026 18:00 | Scheduled | RC24 In a town where the moon falls down every night (lazy Gus pushes it up Moon Hill, moon chase, ice cream truck flattened, circus-ball launch – the mayor fishes the moon down to sell helmets and gets hooked to it, 66.0 s) | 6b17d560da1cd13e109ae4b2 | 2645bef |
