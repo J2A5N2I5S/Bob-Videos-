@@ -20,5 +20,6 @@ rulecity/engine/rc*/*.log
 rulecity/engine/rc*/list.txt
 rulecity/engine/rc*/chk/
 rulecity/engine/rc*/sheet/
+rulecity/engine/rc*/cs/
 engine/render*.log
 engine/sheet*/
