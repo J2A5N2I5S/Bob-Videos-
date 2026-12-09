@@ -56,3 +56,4 @@ His goal is to **earn money** (TikTok Creator Rewards): every video must be **lo
 - Contact sheet of chosen stills in fixed order: `./tile.sh rc05 rc05/sheet.png 3 6.5 9` (stills must exist; avoids glob ordering).
 - Camera tip: the frame is narrow (9:16) – keep dialogue cameras ~12–20 units away, and make sure raised arms don't cover faces.
 - **Overlays for retention (03.12.):** `update(T)` may also return `cta: { kind: 'follow' | 'comment' | 'like', t0, text, sub }` (animated card with tapping hand at 79 % height; keep it on screen ~2–3 s; captions stay at 60 %) and `punch: t0` (white flash for 0.18 s from absolute time t0 – use for pattern interrupts together with a quick camera push-in). Add matching SFX (`popup`, `ding`, `hit`) in `sfx.json`.
+- **Buffer media (09.12.2026):** `upload_asset` is refused (connector lacks permission). Attach the video directly in `create_post` as `assets: [{ video: { url: "<raw.githubusercontent URL with SHA>" } }]` – this works.
