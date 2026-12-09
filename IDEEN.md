@@ -19,7 +19,7 @@
 - [x] Was wäre, wenn das Internet einen Tag lang weg ist? → gepostet 09.12.2026 12:00
 - [x] Was wäre, wenn du alles hörst, was Leute über dich denken? → gepostet 09.12.2026 17:00
 - [x] Was wäre, wenn Monster unter dem Bett Angst vor Kindern hätten? → gepostet 09.12.2026 19:00
-- [ ] Was wäre, wenn Bob plötzlich unsichtbar wird – aber nur für Lena nicht?
+- [x] Was wäre, wenn Bob plötzlich unsichtbar wird – aber nur für Lena nicht? → gepostet 10.12.2026 12:00
 - [ ] Was wäre, wenn jede Lüge deine Nase leuchten lässt?
 - [ ] Was wäre, wenn du nur noch rückwärts laufen könntest?
 
