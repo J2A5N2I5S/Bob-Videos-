@@ -24,8 +24,9 @@
 | 06.12.2026 19:00 | Sturz macht jünger (83,3 s) | Bob_Sturz_juenger.mp4 | ff6941ef-5be1-4f9b-9d67-f0244c45f0a1 |
 | 09.12.2026 12:00 | Internet einen Tag weg (82,3 s) | Bob_Internet_weg.mp4 | cab384d4-374d-4594-b7ff-c666f4cae8c4 |
 | 09.12.2026 17:00 | Gedanken hören (80,8 s) | Bob_Gedanken_hoeren.mp4 | 58fb9ba3-cd2d-488d-a31b-32efbf62de13 |
+| 09.12.2026 19:00 | Monster unterm Bett (84,7 s) | Bob_Monster_unterm_Bett.mp4 | 708b5faa-8bc8-4136-9420-8bf76243549a |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
 Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
 Neustart 08.12.2026 (Creator): 3 Videos pro Tag, Läufe 07:37/10:37/13:37, Slots 12:00/17:00/19:00.
-Nächster freier Slot: 09.12.2026 19:00
+Nächster freier Slot: 10.12.2026 12:00
