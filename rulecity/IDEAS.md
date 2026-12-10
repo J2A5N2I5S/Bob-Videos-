@@ -27,7 +27,7 @@
 - [x] In a town where it snows candy once a week – and the dentist is the richest man in town – RC26
 - [x] In a town where you must sing instead of talking (a robber gets caught because he can't stop singing his plan) – RC27
 - [x] In a town where your height changes with your grades (Noah fails one test and becomes a giant) – RC28
-- [ ] In a town where every wish you say out loud comes true – but backwards (Mila wishes for "no more homework" and the school floats away; a hot-air chase over the city – twist: her grumpy teacher made the same wish)
+- [x] In a town where every wish you say out loud comes true – but backwards (Mila wishes for "no more homework" and the school floats away; a hot-air chase over the city – twist: her grumpy teacher made the same wish) – RC29
 - [ ] In a town where the streets move like treadmills every night (a pizza delivery girl races the moving roads to save a birthday party – twist: the birthday kid controls the streets)
 - [ ] In a town where you turn into the animal you ate last (Leo eats a chicken nugget before the big football final, flaps across the field – twist: the referee ate a cheetah burger)
 - [ ] In a town where the oldest person must race the youngest every year (Grandpa Hank, 101, vs. baby Zoe on a skateboard – twist: the baby wins by sleeping across the finish line)
