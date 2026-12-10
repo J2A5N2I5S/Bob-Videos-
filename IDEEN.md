@@ -20,7 +20,7 @@
 - [x] Was wäre, wenn du alles hörst, was Leute über dich denken? → gepostet 09.12.2026 17:00
 - [x] Was wäre, wenn Monster unter dem Bett Angst vor Kindern hätten? → gepostet 09.12.2026 19:00
 - [x] Was wäre, wenn Bob plötzlich unsichtbar wird – aber nur für Lena nicht? → gepostet 10.12.2026 12:00
-- [ ] Was wäre, wenn jede Lüge deine Nase leuchten lässt?
+- [x] Was wäre, wenn jede Lüge deine Nase leuchten lässt? → gepostet 10.12.2026 17:00
 - [ ] Was wäre, wenn du nur noch rückwärts laufen könntest?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
@@ -28,3 +28,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (01.12.2026 07:37: Statistik – Spiegelbild 234 Aufrufe, Keiner arbeitet 18, Kein Geld < 17 → Spiegelbild Teil 2 gemacht.)
 (02.12.2026 07:37: Statistik – alle Bob-Videos liegen eng beieinander (Zahl über dem Kopf 260, Schatten 249, Lügen 240, Spiegelbild 239, Zeit 235, Schwerkraft 229, Spiegelbild Teil 2 228) → kein Thema deutlich stärker, keine Fortsetzung eingeschoben.)
 (09.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits aufgebraucht (Profil-/Post-Statistik kostet 5 Credits). Keine Fortsetzung eingeschoben, nächste Idee aus der Liste genommen.)
+(10.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 bleibt zurückgestellt, nächste Idee genommen.)
