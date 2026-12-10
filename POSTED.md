@@ -28,8 +28,9 @@
 | 10.12.2026 12:00 | Unsichtbar – nur Lena sieht ihn (93,3 s) | Bob_Unsichtbar_Lena.mp4 | 26c2e462-beed-4053-8a6f-ba17fc70029d |
 | 10.12.2026 17:00 | Nase leuchtet bei Lügen (90,0 s) | Bob_Nase_leuchtet.mp4 | 419c42ac-1bee-4fca-ab46-9815b3ac3fcc |
 | 10.12.2026 19:00 | Nur noch rückwärts laufen (87,4 s) | Bob_Rueckwaerts_laufen.mp4 | 4c771c07-d89e-4c40-ae6c-08d0bcf8f7a7 |
+| 11.12.2026 12:00 | Wünsche werden falsch herum wahr (95,9 s) | Bob_Wuensche_falsch_herum.mp4 | 6c66135f-5245-404f-812b-ff91b25444bf |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
 Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
 Neustart 08.12.2026 (Creator): 3 Videos pro Tag, Läufe 07:37/10:37/13:37, Slots 12:00/17:00/19:00.
-Nächster freier Slot: 11.12.2026 12:00
+Nächster freier Slot: 11.12.2026 17:00
