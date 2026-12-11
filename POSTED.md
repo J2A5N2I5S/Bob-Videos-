@@ -30,8 +30,9 @@
 | 10.12.2026 19:00 | Nur noch rückwärts laufen (87,4 s) | Bob_Rueckwaerts_laufen.mp4 | 4c771c07-d89e-4c40-ae6c-08d0bcf8f7a7 |
 | 11.12.2026 12:00 | Wünsche werden falsch herum wahr (95,9 s) | Bob_Wuensche_falsch_herum.mp4 | 6c66135f-5245-404f-812b-ff91b25444bf |
 | 11.12.2026 17:00 | Kuscheltier wird lebendig und beschützt Bob (83,1 s) | Bob_Kuscheltier_Beschuetzer.mp4 | 4a217e82-c13d-4ca2-af40-e4d9ba7e619f |
+| 11.12.2026 19:00 | Nur ein einziger Tag Winter – Bob verpasst ihn (90,1 s) | Bob_Ein_Tag_Winter.mp4 | 05025cd0-1d18-4939-ad98-cdb785204b32 |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
 Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
 Neustart 08.12.2026 (Creator): 3 Videos pro Tag, Läufe 07:37/10:37/13:37, Slots 12:00/17:00/19:00.
-Nächster freier Slot: 11.12.2026 19:00
+Nächster freier Slot: 12.12.2026 12:00

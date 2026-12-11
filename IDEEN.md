@@ -24,7 +24,11 @@
 - [x] Was wäre, wenn du nur noch rückwärts laufen könntest? → gepostet 10.12.2026 19:00
 - [x] Was wäre, wenn jeder deiner Wünsche wahr wird – aber immer falsch herum? → gepostet 11.12.2026 12:00
 - [x] Was wäre, wenn dein Kuscheltier nachts lebendig wird und dich beschützt? → gepostet 11.12.2026 17:00
-- [ ] Was wäre, wenn es nur noch einen einzigen Tag Winter gäbe – und Bob ihn verpasst?
+- [x] Was wäre, wenn es nur noch einen einzigen Tag Winter gäbe – und Bob ihn verpasst? → gepostet 11.12.2026 19:00
+- [ ] Was wäre, wenn Weihnachtsgeschenke sich selbst aussuchen dürften, zu wem sie wollen?
+- [ ] Was wäre, wenn Bob einen Tag lang mit Kevin den Körper tauscht?
+- [ ] Was wäre, wenn jede Schneeflocke einen Wunsch erfüllt – aber nur, bis sie schmilzt?
+- [ ] Was wäre, wenn dein Schatten nachts ohne dich auf Abenteuer geht?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
