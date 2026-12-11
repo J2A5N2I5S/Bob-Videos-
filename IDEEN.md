@@ -25,7 +25,7 @@
 - [x] Was wäre, wenn jeder deiner Wünsche wahr wird – aber immer falsch herum? → gepostet 11.12.2026 12:00
 - [x] Was wäre, wenn dein Kuscheltier nachts lebendig wird und dich beschützt? → gepostet 11.12.2026 17:00
 - [x] Was wäre, wenn es nur noch einen einzigen Tag Winter gäbe – und Bob ihn verpasst? → gepostet 11.12.2026 19:00
-- [ ] Was wäre, wenn Weihnachtsgeschenke sich selbst aussuchen dürften, zu wem sie wollen?
+- [x] Was wäre, wenn Weihnachtsgeschenke sich selbst aussuchen dürften, zu wem sie wollen? → gepostet 12.12.2026 12:00
 - [ ] Was wäre, wenn Bob einen Tag lang mit Kevin den Körper tauscht?
 - [ ] Was wäre, wenn jede Schneeflocke einen Wunsch erfüllt – aber nur, bis sie schmilzt?
 - [ ] Was wäre, wenn Bob für einen Tag Bürgermeister der Stadt wird?
