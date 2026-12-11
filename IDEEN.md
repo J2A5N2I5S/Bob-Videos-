@@ -23,7 +23,7 @@
 - [x] Was wäre, wenn jede Lüge deine Nase leuchten lässt? → gepostet 10.12.2026 17:00
 - [x] Was wäre, wenn du nur noch rückwärts laufen könntest? → gepostet 10.12.2026 19:00
 - [x] Was wäre, wenn jeder deiner Wünsche wahr wird – aber immer falsch herum? → gepostet 11.12.2026 12:00
-- [ ] Was wäre, wenn dein Kuscheltier nachts lebendig wird und dich beschützt?
+- [x] Was wäre, wenn dein Kuscheltier nachts lebendig wird und dich beschützt? → gepostet 11.12.2026 17:00
 - [ ] Was wäre, wenn es nur noch einen einzigen Tag Winter gäbe – und Bob ihn verpasst?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
@@ -32,3 +32,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (02.12.2026 07:37: Statistik – alle Bob-Videos liegen eng beieinander (Zahl über dem Kopf 260, Schatten 249, Lügen 240, Spiegelbild 239, Zeit 235, Schwerkraft 229, Spiegelbild Teil 2 228) → kein Thema deutlich stärker, keine Fortsetzung eingeschoben.)
 (09.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits aufgebraucht (Profil-/Post-Statistik kostet 5 Credits). Keine Fortsetzung eingeschoben, nächste Idee aus der Liste genommen.)
 (10.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 bleibt zurückgestellt, nächste Idee genommen.)
+(11.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0. Keine Fortsetzung eingeschoben, nächste Idee genommen.)
