@@ -28,7 +28,7 @@
 - [ ] Was wäre, wenn Weihnachtsgeschenke sich selbst aussuchen dürften, zu wem sie wollen?
 - [ ] Was wäre, wenn Bob einen Tag lang mit Kevin den Körper tauscht?
 - [ ] Was wäre, wenn jede Schneeflocke einen Wunsch erfüllt – aber nur, bis sie schmilzt?
-- [ ] Was wäre, wenn dein Schatten nachts ohne dich auf Abenteuer geht?
+- [ ] Was wäre, wenn Bob für einen Tag Bürgermeister der Stadt wird?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
