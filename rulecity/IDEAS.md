@@ -34,6 +34,8 @@
 - [x] In a town where your reflection can step out of the mirror for one hour (Ivy's reflection robs the candy store; a mirror-maze chase – twist: Ivy was the reflection all along) – RC33
 - [x] In a town where the ground turns into trampoline every Friday (mail carrier Otis bounces over rooftops to deliver a wedding ring before the ceremony – twist: the bride bounced away first) – RC34
 - [x] In a town where every pet grows to giant size when it's hungry (Max forgets to feed his hamster; a building-sized hamster rolls through downtown in its giant wheel – twist: the mayor's goldfish is next) – RC35
-- [ ] In a town where you swap voices with the last person you high-fived (shy kid Rosa high-fives a famous opera singer before the school talent show – twist: the singer got Rosa's squeaky voice live on TV)
+- [x] In a town where you swap voices with the last person you high-fived (shy kid Rosa high-fives a famous opera singer before the school talent show – twist: the singer got Rosa's squeaky voice live on TV) – RC36
+- [ ] In a town where every staircase becomes a slide at midnight (night-shift nurse Theo races down a 40-floor hospital slide with a runaway baby crib – twist: the babies built the slides)
+- [ ] In a town where you can trade one year of your life for one wish (greedy banker Mr. Coin wishes for gold and turns into a baby – twist: his grandma traded her years to become 20 again and takes over the bank)
 
 After the list is done: invent new "In a town where …" ideas with lots of action, emotion and a twist.
