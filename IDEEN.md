@@ -28,7 +28,10 @@
 - [x] Was wäre, wenn Weihnachtsgeschenke sich selbst aussuchen dürften, zu wem sie wollen? → gepostet 12.12.2026 12:00
 - [x] Was wäre, wenn Bob einen Tag lang mit Kevin den Körper tauscht? → gepostet 12.12.2026 17:00
 - [x] Was wäre, wenn jede Schneeflocke einen Wunsch erfüllt – aber nur, bis sie schmilzt? → gepostet 12.12.2026 19:00
-- [ ] Was wäre, wenn Bob für einen Tag Bürgermeister der Stadt wird?
+- [x] Was wäre, wenn Bob für einen Tag Bürgermeister der Stadt wird? → gepostet 13.12.2026 12:00
+- [ ] Was wäre, wenn jeder Regentropfen eine Erinnerung zurückbringt?
+- [ ] Was wäre, wenn Bob eine Fernbedienung für seine Familie findet?
+- [ ] Was wäre, wenn die Sterne eines Nachts vom Himmel fallen – direkt in Bobs Garten?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)

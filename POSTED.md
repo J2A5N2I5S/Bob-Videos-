@@ -34,8 +34,9 @@
 | 12.12.2026 12:00 | Geschenke entscheiden selbst, zu wem sie wollen (90,3 s) | Bob_Geschenke_entscheiden.mp4 | a949758a-987f-4e6a-86ce-10c4ca0f7b2c |
 | 12.12.2026 17:00 | Körpertausch mit Kevin (82,5 s) | Bob_Koerpertausch_Kevin.mp4 | 9109e47c-e7cf-4987-9da3-6414e7914237 |
 | 12.12.2026 19:00 | Schneeflocken erfüllen Wünsche – bis sie schmelzen (97,6 s) | Bob_Schneeflocken_Wuensche.mp4 | e84872d0-9ef7-4a00-8c24-b7c4d4c185a4 |
+| 13.12.2026 12:00 | Bob wird für einen Tag Bürgermeister (96,8 s) | Bob_Buergermeister.mp4 | 86f75acd-8e8b-4855-a159-0d91fa06110d |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
 Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
 Neustart 08.12.2026 (Creator): 3 Videos pro Tag, Läufe 07:37/10:37/13:37, Slots 12:00/17:00/19:00.
-Nächster freier Slot: 13.12.2026 12:00
+Nächster freier Slot: 13.12.2026 17:00
