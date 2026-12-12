@@ -33,7 +33,7 @@
 - [x] In a town where the oldest person must race the youngest every year (Grandpa Hank, 101, vs. baby Bella on a skateboard – twist: the baby wins by sleeping across the finish line) – RC32
 - [x] In a town where your reflection can step out of the mirror for one hour (Ivy's reflection robs the candy store; a mirror-maze chase – twist: Ivy was the reflection all along) – RC33
 - [x] In a town where the ground turns into trampoline every Friday (mail carrier Otis bounces over rooftops to deliver a wedding ring before the ceremony – twist: the bride bounced away first) – RC34
-- [ ] In a town where every pet grows to giant size when it's hungry (Max forgets to feed his hamster; a building-sized hamster rolls through downtown in its giant wheel – twist: the mayor's goldfish is next)
+- [x] In a town where every pet grows to giant size when it's hungry (Max forgets to feed his hamster; a building-sized hamster rolls through downtown in its giant wheel – twist: the mayor's goldfish is next) – RC35
 - [ ] In a town where you swap voices with the last person you high-fived (shy kid Rosa high-fives a famous opera singer before the school talent show – twist: the singer got Rosa's squeaky voice live on TV)
 
 After the list is done: invent new "In a town where …" ideas with lots of action, emotion and a twist.
