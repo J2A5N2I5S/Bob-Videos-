@@ -27,7 +27,7 @@
 - [x] Was wäre, wenn es nur noch einen einzigen Tag Winter gäbe – und Bob ihn verpasst? → gepostet 11.12.2026 19:00
 - [x] Was wäre, wenn Weihnachtsgeschenke sich selbst aussuchen dürften, zu wem sie wollen? → gepostet 12.12.2026 12:00
 - [x] Was wäre, wenn Bob einen Tag lang mit Kevin den Körper tauscht? → gepostet 12.12.2026 17:00
-- [ ] Was wäre, wenn jede Schneeflocke einen Wunsch erfüllt – aber nur, bis sie schmilzt?
+- [x] Was wäre, wenn jede Schneeflocke einen Wunsch erfüllt – aber nur, bis sie schmilzt? → gepostet 12.12.2026 19:00
 - [ ] Was wäre, wenn Bob für einen Tag Bürgermeister der Stadt wird?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
