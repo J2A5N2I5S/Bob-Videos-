@@ -26,7 +26,7 @@
 - [x] Was wäre, wenn dein Kuscheltier nachts lebendig wird und dich beschützt? → gepostet 11.12.2026 17:00
 - [x] Was wäre, wenn es nur noch einen einzigen Tag Winter gäbe – und Bob ihn verpasst? → gepostet 11.12.2026 19:00
 - [x] Was wäre, wenn Weihnachtsgeschenke sich selbst aussuchen dürften, zu wem sie wollen? → gepostet 12.12.2026 12:00
-- [ ] Was wäre, wenn Bob einen Tag lang mit Kevin den Körper tauscht?
+- [x] Was wäre, wenn Bob einen Tag lang mit Kevin den Körper tauscht? → gepostet 12.12.2026 17:00
 - [ ] Was wäre, wenn jede Schneeflocke einen Wunsch erfüllt – aber nur, bis sie schmilzt?
 - [ ] Was wäre, wenn Bob für einen Tag Bürgermeister der Stadt wird?
 
@@ -37,3 +37,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (09.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits aufgebraucht (Profil-/Post-Statistik kostet 5 Credits). Keine Fortsetzung eingeschoben, nächste Idee aus der Liste genommen.)
 (10.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 bleibt zurückgestellt, nächste Idee genommen.)
 (11.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0. Keine Fortsetzung eingeschoben, nächste Idee genommen.)
+(12.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Keine Fortsetzung eingeschoben, nächste Idee genommen.)
