@@ -35,7 +35,10 @@
 - [x] In a town where the ground turns into trampoline every Friday (mail carrier Otis bounces over rooftops to deliver a wedding ring before the ceremony – twist: the bride bounced away first) – RC34
 - [x] In a town where every pet grows to giant size when it's hungry (Max forgets to feed his hamster; a building-sized hamster rolls through downtown in its giant wheel – twist: the mayor's goldfish is next) – RC35
 - [x] In a town where you swap voices with the last person you high-fived (shy kid Rosa high-fives a famous opera singer before the school talent show – twist: the singer got Rosa's squeaky voice live on TV) – RC36
-- [ ] In a town where every staircase becomes a slide at midnight (night-shift nurse Theo races down a 40-floor hospital slide with a runaway baby crib – twist: the babies built the slides)
+- [x] In a town where every staircase becomes a slide at midnight (night-shift nurse Theo races down a 40-floor hospital slide with a runaway baby crib – twist: the babies built the slides) – RC37
 - [ ] In a town where you can trade one year of your life for one wish (greedy banker Mr. Coin wishes for gold and turns into a baby – twist: his grandma traded her years to become 20 again and takes over the bank)
+- [ ] In a town where every umbrella makes you fly when it rains (shy paperboy Finn gets blown over the city in a storm and must land on the moving circus train – twist: the weatherman makes the storms to sell umbrellas)
+- [ ] In a town where your sneeze teleports you somewhere random (allergic chef Rosa sneezes through a volcano, a shark tank and the Moon while carrying the royal wedding cake – twist: the pepper was swapped by the jealous cake rival)
+- [ ] In a town where the last person to fall asleep controls everyone's dreams (insomniac Kai turns the whole town's dreams into a giant dodgeball game – twist: the town's grandma was awake even longer)
 
 After the list is done: invent new "In a town where …" ideas with lots of action, emotion and a twist.
