@@ -1,6 +1,7 @@
 # Build-Zwischenstände der Engine (werden bei jedem Lauf neu erzeugt)
 __pycache__/
 engine/parts*/
+engine/r[0-9]*/
 engine/stills*/
 engine/video*.mp4
 engine/audio*.wav
