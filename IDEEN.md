@@ -29,7 +29,7 @@
 - [x] Was wäre, wenn Bob einen Tag lang mit Kevin den Körper tauscht? → gepostet 12.12.2026 17:00
 - [x] Was wäre, wenn jede Schneeflocke einen Wunsch erfüllt – aber nur, bis sie schmilzt? → gepostet 12.12.2026 19:00
 - [x] Was wäre, wenn Bob für einen Tag Bürgermeister der Stadt wird? → gepostet 13.12.2026 12:00
-- [ ] Was wäre, wenn jeder Regentropfen eine Erinnerung zurückbringt?
+- [x] Was wäre, wenn jeder Regentropfen eine Erinnerung zurückbringt? → gepostet 13.12.2026 17:00
 - [ ] Was wäre, wenn Bob eine Fernbedienung für seine Familie findet?
 - [ ] Was wäre, wenn die Sterne eines Nachts vom Himmel fallen – direkt in Bobs Garten?
 
@@ -41,3 +41,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (10.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 bleibt zurückgestellt, nächste Idee genommen.)
 (11.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0. Keine Fortsetzung eingeschoben, nächste Idee genommen.)
 (12.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Keine Fortsetzung eingeschoben, nächste Idee genommen.)
+(13.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Keine Fortsetzung eingeschoben, nächste Idee genommen.)
