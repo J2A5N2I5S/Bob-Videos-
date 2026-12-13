@@ -30,7 +30,7 @@
 - [x] Was wäre, wenn jede Schneeflocke einen Wunsch erfüllt – aber nur, bis sie schmilzt? → gepostet 12.12.2026 19:00
 - [x] Was wäre, wenn Bob für einen Tag Bürgermeister der Stadt wird? → gepostet 13.12.2026 12:00
 - [x] Was wäre, wenn jeder Regentropfen eine Erinnerung zurückbringt? → gepostet 13.12.2026 17:00
-- [ ] Was wäre, wenn Bob eine Fernbedienung für seine Familie findet?
+- [x] Was wäre, wenn Bob eine Fernbedienung für seine Familie findet? → gepostet 13.12.2026 19:00
 - [ ] Was wäre, wenn die Sterne eines Nachts vom Himmel fallen – direkt in Bobs Garten?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
