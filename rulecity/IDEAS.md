@@ -38,7 +38,7 @@
 - [x] In a town where every staircase becomes a slide at midnight (night-shift nurse Theo races down a 40-floor hospital slide with a runaway baby crib – twist: the babies built the slides) – RC37
 - [x] In a town where every wish makes you one year younger (greedy banker Mr. Coin wishes for gold until he is a baby – twist: his grandma wished all week, is 20 again and takes over the bank) – RC38
 - [x] In a town where every umbrella makes you fly when it rains (shy paperboy Finn gets blown over the city in a storm and must land on the moving circus train – twist: the weatherman makes the storms to sell umbrellas) – RC39
-- [ ] In a town where your sneeze teleports you somewhere random (allergic chef Rosa sneezes through a volcano, a shark tank and the Moon while carrying the royal wedding cake – twist: the pepper was swapped by the jealous cake rival)
+- [x] In a town where your sneeze teleports you somewhere random (allergic chef Rosa sneezes through a volcano, a shark tank and the Moon while carrying the royal wedding cake – twist: the pepper was swapped by the jealous cake rival) – RC40
 - [ ] In a town where the last person to fall asleep controls everyone's dreams (insomniac Kai turns the whole town's dreams into a giant dodgeball game – twist: the town's grandma was awake even longer)
 
 After the list is done: invent new "In a town where …" ideas with lots of action, emotion and a twist.
