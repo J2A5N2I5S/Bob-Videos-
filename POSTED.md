@@ -37,8 +37,9 @@
 | 13.12.2026 12:00 | Bob wird für einen Tag Bürgermeister (96,8 s) | Bob_Buergermeister.mp4 | 86f75acd-8e8b-4855-a159-0d91fa06110d |
 | 13.12.2026 17:00 | Regentropfen bringen Erinnerungen zurück – Fips am Leuchtturm (99,7 s) | Bob_Regentropfen_Erinnerungen.mp4 | 75d71d34-3978-421b-bd12-512b37160297 |
 | 13.12.2026 19:00 | Familien-Fernbedienung – Papa hat eine zweite (89,7 s) | Bob_Fernbedienung_Familie.mp4 | a34d79ae-5b00-41f2-818a-3061ce8538fe |
+| 14.12.2026 12:00 | Sterne fallen in Bobs Garten – Funki und das leuchtende Ei (93,4 s) | Bob_Sterne_fallen.mp4 | 31cb8d48-da71-49ec-895d-08c88bdb7eb4 |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
 Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
 Neustart 08.12.2026 (Creator): 3 Videos pro Tag, Läufe 07:37/10:37/13:37, Slots 12:00/17:00/19:00.
-Nächster freier Slot: 14.12.2026 12:00
+Nächster freier Slot: 14.12.2026 17:00

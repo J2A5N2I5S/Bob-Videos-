@@ -31,7 +31,13 @@
 - [x] Was wäre, wenn Bob für einen Tag Bürgermeister der Stadt wird? → gepostet 13.12.2026 12:00
 - [x] Was wäre, wenn jeder Regentropfen eine Erinnerung zurückbringt? → gepostet 13.12.2026 17:00
 - [x] Was wäre, wenn Bob eine Fernbedienung für seine Familie findet? → gepostet 13.12.2026 19:00
-- [ ] Was wäre, wenn die Sterne eines Nachts vom Himmel fallen – direkt in Bobs Garten?
+- [x] Was wäre, wenn die Sterne eines Nachts vom Himmel fallen – direkt in Bobs Garten? → gepostet 14.12.2026 12:00
+- [ ] Was wäre, wenn aus dem leuchtenden Ei in Bobs Beet etwas schlüpft? (Sterne TEIL 2 – Fortsetzung mit Funki, erst nehmen, wenn Teil 1 gut läuft; sonst überspringen)
+- [ ] Was wäre, wenn Bobs Schulranzen ein Portal in eine andere Welt ist?
+- [ ] Was wäre, wenn jedes Lachen dich ein Stück in die Luft schweben lässt?
+- [ ] Was wäre, wenn Bob eines Morgens aufwacht und alle Erwachsenen sind Kinder?
+- [ ] Was wäre, wenn dein Lieblingsessen plötzlich lebendig wird und wegläuft?
+- [ ] Was wäre, wenn Bob jeden Tag einen Tag älter aufwacht – aber 10 Jahre?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
