@@ -35,7 +35,7 @@
 - [ ] Was wäre, wenn aus dem leuchtenden Ei in Bobs Beet etwas schlüpft? (Sterne TEIL 2 – Fortsetzung mit Funki, erst nehmen, wenn Teil 1 gut läuft; sonst überspringen)
 - [x] Was wäre, wenn Bobs Schulranzen ein Portal in eine andere Welt ist? → gepostet 14.12.2026 17:00
 - [x] Was wäre, wenn jedes Lachen dich ein Stück in die Luft schweben lässt? → gepostet 14.12.2026 19:00
-- [ ] Was wäre, wenn Bob eines Morgens aufwacht und alle Erwachsenen sind Kinder?
+- [x] Was wäre, wenn Bob eines Morgens aufwacht und alle Erwachsenen sind Kinder? → gepostet 15.12.2026 12:00
 - [ ] Was wäre, wenn dein Lieblingsessen plötzlich lebendig wird und wegläuft?
 - [ ] Was wäre, wenn Bob jeden Tag einen Tag älter aufwacht – aber 10 Jahre?
 

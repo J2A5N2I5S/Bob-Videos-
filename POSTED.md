@@ -40,8 +40,9 @@
 | 14.12.2026 12:00 | Sterne fallen in Bobs Garten – Funki und das leuchtende Ei (93,4 s) | Bob_Sterne_fallen.mp4 | 31cb8d48-da71-49ec-895d-08c88bdb7eb4 |
 | 14.12.2026 17:00 | Schulranzen ist ein Portal – Dino Krümel bringt die Hausaufgaben (80,3 s) | Bob_Ranzen_Portal.mp4 | 1c111d7a-9fbf-4f6b-a1ef-8cd6d8a4f8a3 |
 | 14.12.2026 19:00 | Jedes Lachen lässt dich schweben – Twist: die ganze Stadt schwebt (83,9 s) | Bob_Lachen_schweben.mp4 | ba042907-1ba1-4e70-ac9a-c498f8374267 |
+| 15.12.2026 12:00 | Alle Erwachsenen sind Kinder – Bus-Notbremse, Bäckereibrand, Twist: grauer Schnurrbart (90,8 s) | Bob_Erwachsene_Kinder.mp4 | 1dce80aa-5c65-4c8d-bc7a-5bad0aab5d19 |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
 Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
 Neustart 08.12.2026 (Creator): 3 Videos pro Tag, Läufe 07:37/10:37/13:37, Slots 12:00/17:00/19:00.
-Nächster freier Slot: 15.12.2026 12:00
+Nächster freier Slot: 15.12.2026 17:00
