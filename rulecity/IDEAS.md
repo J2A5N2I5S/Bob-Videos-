@@ -39,6 +39,11 @@
 - [x] In a town where every wish makes you one year younger (greedy banker Mr. Coin wishes for gold until he is a baby – twist: his grandma wished all week, is 20 again and takes over the bank) – RC38
 - [x] In a town where every umbrella makes you fly when it rains (shy paperboy Finn gets blown over the city in a storm and must land on the moving circus train – twist: the weatherman makes the storms to sell umbrellas) – RC39
 - [x] In a town where your sneeze teleports you somewhere random (allergic chef Rosa sneezes through a volcano, a shark tank and the Moon while carrying the royal wedding cake – twist: the pepper was swapped by the jealous cake rival) – RC40
-- [ ] In a town where the last person to fall asleep controls everyone's dreams (insomniac Kai turns the whole town's dreams into a giant dodgeball game – twist: the town's grandma was awake even longer)
+- [x] In a town where the last person to fall asleep controls everyone's dreams (insomniac Ezra turns the whole town's dreams into a giant dodgeball game – twist: Grandma Mabel was awake even longer) – RC41
+- [ ] In a town where every time you lie, your nose turns into a different animal (car salesman Vince lies to sell a broken car – an elephant trunk, a duck beak, a rhino horn; a runaway car chase through the market – twist: the car was the one telling lies all along)
+- [ ] In a town where the fastest eater wins the house (skinny kid Pablo vs. a giant hot-dog champion in a food race through the streets, food trucks as checkpoints – twist: Pablo's grandma cooked everything and is the real champion)
+- [ ] In a town where your pet speaks your secrets out loud at noon (shy Lena's parrot flies over the school shouting her crush's name; she chases it over rooftops and a hot-air balloon – twist: the crush's cat shouts back the same secret)
+- [ ] In a town where every elevator goes to a random floor of a random building (office worker Theo has to deliver a cake to floor 100 – jungle floor, pool floor, zero-gravity floor – twist: floor 100 is the elevator's own birthday party)
+- [ ] In a town where you swap places with whoever you look at for 3 seconds (bus driver Gloria accidentally swaps with a pilot mid-flight and must land the plane – twist: the pilot is driving her bus perfectly)
 
 After the list is done: invent new "In a town where …" ideas with lots of action, emotion and a twist.
