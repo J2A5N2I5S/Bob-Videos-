@@ -33,7 +33,7 @@
 - [x] Was wäre, wenn Bob eine Fernbedienung für seine Familie findet? → gepostet 13.12.2026 19:00
 - [x] Was wäre, wenn die Sterne eines Nachts vom Himmel fallen – direkt in Bobs Garten? → gepostet 14.12.2026 12:00
 - [ ] Was wäre, wenn aus dem leuchtenden Ei in Bobs Beet etwas schlüpft? (Sterne TEIL 2 – Fortsetzung mit Funki, erst nehmen, wenn Teil 1 gut läuft; sonst überspringen)
-- [ ] Was wäre, wenn Bobs Schulranzen ein Portal in eine andere Welt ist?
+- [x] Was wäre, wenn Bobs Schulranzen ein Portal in eine andere Welt ist? → gepostet 14.12.2026 17:00
 - [ ] Was wäre, wenn jedes Lachen dich ein Stück in die Luft schweben lässt?
 - [ ] Was wäre, wenn Bob eines Morgens aufwacht und alle Erwachsenen sind Kinder?
 - [ ] Was wäre, wenn dein Lieblingsessen plötzlich lebendig wird und wegläuft?
@@ -48,3 +48,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (11.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0. Keine Fortsetzung eingeschoben, nächste Idee genommen.)
 (12.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Keine Fortsetzung eingeschoben, nächste Idee genommen.)
 (13.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Keine Fortsetzung eingeschoben, nächste Idee genommen.)
+(14.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Sterne Teil 2 zurückgestellt (Teil 1 geht erst heute 12:00 online), nächste Idee genommen.)
