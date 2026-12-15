@@ -36,7 +36,7 @@
 - [x] Was wäre, wenn Bobs Schulranzen ein Portal in eine andere Welt ist? → gepostet 14.12.2026 17:00
 - [x] Was wäre, wenn jedes Lachen dich ein Stück in die Luft schweben lässt? → gepostet 14.12.2026 19:00
 - [x] Was wäre, wenn Bob eines Morgens aufwacht und alle Erwachsenen sind Kinder? → gepostet 15.12.2026 12:00
-- [ ] Was wäre, wenn dein Lieblingsessen plötzlich lebendig wird und wegläuft?
+- [x] Was wäre, wenn dein Lieblingsessen plötzlich lebendig wird und wegläuft? → gepostet 15.12.2026 17:00
 - [ ] Was wäre, wenn Bob jeden Tag einen Tag älter aufwacht – aber 10 Jahre?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
@@ -49,3 +49,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (12.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Keine Fortsetzung eingeschoben, nächste Idee genommen.)
 (13.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Keine Fortsetzung eingeschoben, nächste Idee genommen.)
 (14.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Sterne Teil 2 zurückgestellt (Teil 1 geht erst heute 12:00 online), nächste Idee genommen.)
+(15.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
