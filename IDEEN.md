@@ -37,7 +37,10 @@
 - [x] Was wäre, wenn jedes Lachen dich ein Stück in die Luft schweben lässt? → gepostet 14.12.2026 19:00
 - [x] Was wäre, wenn Bob eines Morgens aufwacht und alle Erwachsenen sind Kinder? → gepostet 15.12.2026 12:00
 - [x] Was wäre, wenn dein Lieblingsessen plötzlich lebendig wird und wegläuft? → gepostet 15.12.2026 17:00
-- [ ] Was wäre, wenn Bob jeden Tag einen Tag älter aufwacht – aber 10 Jahre?
+- [x] Was wäre, wenn Bob jeden Tag einen Tag älter aufwacht – aber 10 Jahre? → gepostet 15.12.2026 19:00
+- [ ] Was wäre, wenn Bobs Schatten einen eigenen Weihnachtswunsch hat – und ihn heimlich erfüllt?
+- [ ] Was wäre, wenn alle Spielzeuge der Stadt nachts eine Rettungsmission starten?
+- [ ] Was wäre, wenn Bob jedes Mal die Größe wechselt, wenn er niest?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
