@@ -38,7 +38,7 @@
 - [x] Was wäre, wenn Bob eines Morgens aufwacht und alle Erwachsenen sind Kinder? → gepostet 15.12.2026 12:00
 - [x] Was wäre, wenn dein Lieblingsessen plötzlich lebendig wird und wegläuft? → gepostet 15.12.2026 17:00
 - [x] Was wäre, wenn Bob jeden Tag einen Tag älter aufwacht – aber 10 Jahre? → gepostet 15.12.2026 19:00
-- [ ] Was wäre, wenn Bobs Schatten einen eigenen Weihnachtswunsch hat – und ihn heimlich erfüllt?
+- [x] Was wäre, wenn Bobs Schatten einen eigenen Weihnachtswunsch hat – und ihn heimlich erfüllt? → gepostet 16.12.2026 12:00
 - [ ] Was wäre, wenn alle Spielzeuge der Stadt nachts eine Rettungsmission starten?
 - [ ] Was wäre, wenn Bob jedes Mal die Größe wechselt, wenn er niest?
 

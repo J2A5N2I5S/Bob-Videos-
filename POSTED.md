@@ -43,8 +43,9 @@
 | 15.12.2026 12:00 | Alle Erwachsenen sind Kinder – Bus-Notbremse, Bäckereibrand, Twist: grauer Schnurrbart (90,8 s) | Bob_Erwachsene_Kinder.mp4 | 1dce80aa-5c65-4c8d-bc7a-5bad0aab5d19 |
 | 15.12.2026 17:00 | Lieblingsessen läuft weg – Pizza Peppi, Weihnachtsmarkt, Eisbahn, Möwe, Twist: Käsebrot zwinkert (86,0 s) | Bob_Lieblingsessen_wegrennen.mp4 | 5ed8c7c4-8029-4035-bb09-936ddd8862c8 |
 | 15.12.2026 19:00 | Jeden Tag 10 Jahre älter – Standuhr, Bart, Chef, Treppenberg, „Hallo, Opa“, Twist: Opa auf dem Skateboard (87,8 s) | Bob_10_Jahre_aelter.mp4 | 463f58ed-7b20-4712-bd01-7328b8a10aae |
+| 16.12.2026 12:00 | Schatten hat einen Weihnachtswunsch – Lichterketten-Klau, Dächerjagd, Frau Winter, Twist: zwei Schatten sind beste Freunde (87,8 s) | Bob_Schatten_Weihnachtswunsch.mp4 | cfb546f9-b409-4549-8ed4-2022b145392c |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
 Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
 Neustart 08.12.2026 (Creator): 3 Videos pro Tag, Läufe 07:37/10:37/13:37, Slots 12:00/17:00/19:00.
-Nächster freier Slot: 16.12.2026 12:00
+Nächster freier Slot: 16.12.2026 17:00
