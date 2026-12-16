@@ -39,7 +39,7 @@
 - [x] Was wäre, wenn dein Lieblingsessen plötzlich lebendig wird und wegläuft? → gepostet 15.12.2026 17:00
 - [x] Was wäre, wenn Bob jeden Tag einen Tag älter aufwacht – aber 10 Jahre? → gepostet 15.12.2026 19:00
 - [x] Was wäre, wenn Bobs Schatten einen eigenen Weihnachtswunsch hat – und ihn heimlich erfüllt? → gepostet 16.12.2026 12:00
-- [ ] Was wäre, wenn alle Spielzeuge der Stadt nachts eine Rettungsmission starten?
+- [x] Was wäre, wenn alle Spielzeuge der Stadt nachts eine Rettungsmission starten? → gepostet 16.12.2026 17:00
 - [ ] Was wäre, wenn Bob jedes Mal die Größe wechselt, wenn er niest?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
@@ -53,3 +53,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (13.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Keine Fortsetzung eingeschoben, nächste Idee genommen.)
 (14.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Sterne Teil 2 zurückgestellt (Teil 1 geht erst heute 12:00 online), nächste Idee genommen.)
 (15.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
+(16.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
