@@ -45,8 +45,8 @@
 - [x] In a town where your pet speaks your secrets out loud at noon (shy Lena's parrot flies over the school shouting her crush's name; she chases it over rooftops and a hot-air balloon – twist: the crush's cat shouts back the same secret) – RC44
 - [x] In a town where every elevator goes to a random floor of a random building (office worker Theo has to deliver a cake to floor 100 – jungle floor, pool floor, zero-gravity floor – twist: floor 100 is the elevator's own birthday party) – RC45 (Wendy instead of Theo)
 - [x] In a town where you swap places with whoever you look at for 3 seconds (bus driver Gloria accidentally swaps with a pilot mid-flight and must land the plane – twist: the pilot is driving her bus perfectly) – RC46
-- [x] In a town where every shadow runs away at sunset (lifeguard Kai chases his runaway shadow across the beach, pier and Ferris wheel before it gets dark – twist: the shadow was racing to catch the sun to stop the night)
-- [ ] In a town where you grow one foot taller every time you laugh (grumpy librarian Ms. Prue must not laugh during the comedy festival – a clown chase through the town; twist: she becomes a giant and saves the festival from a storm)
+- [x] In a town where every shadow runs away at sunset (lifeguard Kai chases his runaway shadow across the beach, pier and Ferris wheel before it gets dark – twist: the shadow was racing to catch the sun to stop the night) – RC47
+- [x] In a town where you grow one foot taller every time you laugh (grumpy librarian Ms. Prue must not laugh during the comedy festival – a clown chase through the town; twist: she becomes a giant and saves the festival from a storm) – RC48
 - [ ] In a town where the floor is lava every Monday at 9 (schoolboy Omar is late and must cross the whole town on furniture, buses and trampolines – twist: the principal is stuck on a lamp post too)
 - [ ] In a town where every snowman comes alive at midnight (little Hana builds a tiny snowman who must stop a giant snowball rolling toward the town – twist: the giant snowball is the snowman's grandpa)
 
