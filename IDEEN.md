@@ -41,7 +41,7 @@
 - [x] Was wäre, wenn Bobs Schatten einen eigenen Weihnachtswunsch hat – und ihn heimlich erfüllt? → gepostet 16.12.2026 12:00
 - [x] Was wäre, wenn alle Spielzeuge der Stadt nachts eine Rettungsmission starten? → gepostet 16.12.2026 17:00
 - [x] Was wäre, wenn Bob jedes Mal die Größe wechselt, wenn er niest? → gepostet 16.12.2026 19:00
-- [ ] Was wäre, wenn Bobs Klassenzimmer über Nacht in einen Unterwasser-Palast verwandelt wird?
+- [x] Was wäre, wenn Bobs Klassenzimmer über Nacht in einen Unterwasser-Palast verwandelt wird? → gepostet 17.12.2026 12:00
 - [ ] Was wäre, wenn jede Tür, die Bob öffnet, in ein anderes Jahrhundert führt?
 - [ ] Was wäre, wenn Bob einen Tag lang der einzige Mensch ist, der fliegen kann – und Kevin will das Geheimnis klauen?
 
