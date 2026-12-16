@@ -47,7 +47,7 @@
 - [x] In a town where you swap places with whoever you look at for 3 seconds (bus driver Gloria accidentally swaps with a pilot mid-flight and must land the plane – twist: the pilot is driving her bus perfectly) – RC46
 - [x] In a town where every shadow runs away at sunset (lifeguard Kai chases his runaway shadow across the beach, pier and Ferris wheel before it gets dark – twist: the shadow was racing to catch the sun to stop the night) – RC47
 - [x] In a town where you grow one foot taller every time you laugh (grumpy librarian Ms. Prue must not laugh during the comedy festival – a clown chase through the town; twist: she becomes a giant and saves the festival from a storm) – RC48
-- [ ] In a town where the floor is lava every Monday at 9 (schoolboy Omar is late and must cross the whole town on furniture, buses and trampolines – twist: the principal is stuck on a lamp post too)
+- [x] In a town where the floor is lava every Monday at 9 (schoolboy Omar is late and must cross the whole town on furniture, buses and trampolines – twist: the principal is stuck on a lamp post too)
 - [ ] In a town where every snowman comes alive at midnight (little Hana builds a tiny snowman who must stop a giant snowball rolling toward the town – twist: the giant snowball is the snowman's grandpa)
 
 After the list is done: invent new "In a town where …" ideas with lots of action, emotion and a twist.
