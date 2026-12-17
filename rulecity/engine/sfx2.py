@@ -52,6 +52,9 @@ def powerdown(): d=1.3; n=int(d*SR); t=np.arange(n)/SR; ph=np.cumsum(np.geomspac
 def heart(): n=int(.5*SR); o=np.zeros(n); m=int(.15*SR); b=np.sin(2*np.pi*np.cumsum(np.linspace(80,40,m))/SR)*env(m,.003,.05); o[:m]+=b; o[int(.2*SR):int(.2*SR)+m]+=b*.8; return o*1.2
 F=dict(whoosh=whoosh,beep=beep,boing=boing,thud=thud,hit=hit,pop=pop,popup=popup,popdown=popdown,grow=grow,ding=ding)
 F.update(ice=ice,zap=zap,honk=honk,crash=crash,charge=charge,powerdown=powerdown,heart=heart)
+def whistle(): d=.7; n=int(d*SR); t=np.arange(n)/SR; f=np.where(t<.3,1700+t*2600,2480-(t-.3)*1800)+40*np.sin(2*np.pi*7*t); return np.sin(2*np.pi*np.cumsum(f)/SR)*np.minimum(1,t/.03)*np.minimum(1,(d-t)/.08)*.7
+def rocket(): d=1.4; n=int(d*SR); x=rng.standard_normal(n); y=np.convolve(x,np.ones(12)/12,'same'); return y*2.2*np.minimum(1,np.arange(n)/SR/.05)*np.exp(-np.arange(n)/SR*1.2)
+F.update(whistle=whistle,rocket=rocket)
 for c in C['cuts']: add(mix,c-.18,whoosh(),.18)
 for e in C['events']:
     k,t,g=e[0],e[1],e[2]
