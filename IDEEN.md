@@ -42,7 +42,7 @@
 - [x] Was wäre, wenn alle Spielzeuge der Stadt nachts eine Rettungsmission starten? → gepostet 16.12.2026 17:00
 - [x] Was wäre, wenn Bob jedes Mal die Größe wechselt, wenn er niest? → gepostet 16.12.2026 19:00
 - [x] Was wäre, wenn Bobs Klassenzimmer über Nacht in einen Unterwasser-Palast verwandelt wird? → gepostet 17.12.2026 12:00
-- [ ] Was wäre, wenn jede Tür, die Bob öffnet, in ein anderes Jahrhundert führt?
+- [x] Was wäre, wenn jede Tür, die Bob öffnet, in ein anderes Jahrhundert führt? → gepostet 17.12.2026 17:00
 - [ ] Was wäre, wenn Bob einen Tag lang der einzige Mensch ist, der fliegen kann – und Kevin will das Geheimnis klauen?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
@@ -57,3 +57,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (14.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Sterne Teil 2 zurückgestellt (Teil 1 geht erst heute 12:00 online), nächste Idee genommen.)
 (15.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
 (16.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
+(17.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
