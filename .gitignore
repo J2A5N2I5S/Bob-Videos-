@@ -26,3 +26,4 @@ engine/render*.log
 engine/sheet*/
 engine/cs/
 rulecity/engine/rc*/*.jpg
+engine/cut*/
