@@ -50,7 +50,7 @@
 - [x] In a town where the floor is lava every Monday at 9 (schoolboy Omar is late and must cross the whole town on furniture, buses and trampolines – twist: the principal is stuck on a lamp post too)
 - [x] In a town where every snowman comes alive at midnight (little Hana builds a tiny snowman who must stop a giant snowball rolling toward the town – twist: the giant snowball is the snowman's grandpa) – RC50
 - [x] In a town where every time you sneeze, a random object turns to gold (allergic janitor Gus sneezes through the museum during the royal gala – the queen's dog, the fire alarm, the escape van of a jewel thief; a golden-statue chase – twist: the thief is allergic too and sneezes himself into gold) – RC51
-- [ ] In a town where your pet turns into a giant robot when you whistle (shy kid Milo whistles by accident at the science fair; his hamster-robot stomps across the bridge to stop a runaway rocket – twist: the principal's goldfish is a robot too)
+- [x] In a town where your pet turns into a giant robot when you whistle (shy kid Milo whistles by accident at the science fair; his hamster-robot stomps across the bridge to stop a runaway rocket – twist: the principal's goldfish is a robot too) – RC52
 - [ ] In a town where the moon swaps places with the sun every Friday (night-owl baker Rosa must deliver 100 donuts to the beach party before the sun crashes into the ocean – twist: the moon wanted a vacation)
 
 After the list is done: invent new "In a town where …" ideas with lots of action, emotion and a twist.
