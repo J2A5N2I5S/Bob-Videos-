@@ -44,7 +44,7 @@
 - [x] Was wäre, wenn Bobs Klassenzimmer über Nacht in einen Unterwasser-Palast verwandelt wird? → gepostet 17.12.2026 12:00
 - [x] Was wäre, wenn jede Tür, die Bob öffnet, in ein anderes Jahrhundert führt? → gepostet 17.12.2026 17:00
 - [x] Was wäre, wenn Bob einen Tag lang der einzige Mensch ist, der fliegen kann – und Kevin will das Geheimnis klauen? → gepostet 17.12.2026 19:00
-- [ ] Was wäre, wenn Bobs Schneemann nachts lebendig wird – und vor dem Tauwetter fliehen muss?
+- [x] Was wäre, wenn Bobs Schneemann nachts lebendig wird – und vor dem Tauwetter fliehen muss? → gepostet 18.12.2026 12:00
 - [ ] Was wäre, wenn Bob jeden Tag ein Haustier mehr bekommt – und am siebten Tag ist es ein Drache?
 - [ ] Was wäre, wenn alle Uhren der Stadt plötzlich rückwärts laufen – nur Bob merkt es?
 - [ ] Was wäre, wenn Bob in einem Videospiel aufwacht und nur noch 3 Leben hat?

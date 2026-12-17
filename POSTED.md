@@ -49,8 +49,9 @@
 | 17.12.2026 12:00 | Klassenzimmer wird Unterwasser-Palast – Korallen-Tische, Krake mit Brille, Kevin klaut die Perle, Schildkröten-Jagd durch Quallen-Tunnel, Twist: neuer Lehrer hat acht Arme (83,8 s) | Bob_Unterwasser_Klassenzimmer.mp4 | bd0bfc36-bbf4-4695-b966-02a7b1942056 |
 | 17.12.2026 17:00 | Jede Tür führt in ein anderes Jahrhundert – Ritterburg, Pyramiden + Kamel klaut Mütze, Wilder Westen, Jahr 3000, Eiszeit-Mammut niest, Steinzeit, Twist: der Ritter will Pfannkuchen (86,6 s) | Bob_Tueren_Jahrhunderte.mp4 | c31bf85d-b499-4c2e-bdc4-899baad01c56 |
 | 17.12.2026 19:00 | Bob kann als Einziger fliegen – Zimmerdecke BONK, Gänse-Keil, Schulfenster, TV-Star, Kevins Riesen-Netz, Flug über die Nachtstadt, Twist: Kevin lacht und schwebt (79,1 s) | Bob_Fliegen_Kevin_Geheimnis.mp4 | 73e2e8b2-48f9-4624-bab0-6295188a871d |
+| 18.12.2026 12:00 | Schneemann Knopf flieht vor dem Tauwetter – Mitternachts-Blinzeln, Rodeln, TV-Wetterbericht +20 °C, tropfende Karottennase, Eiswagen-Kühlraum, Kevins Riesen-Föhn, Schneeball-PUFF, Seilbahn, Becher-Abschied, Schal, Schneemann-Armee, Twist: Kevin im Eisblock (88,4 s) | Bob_Schneemann_Tauwetter.mp4 | f84778b6-80ce-49b9-8184-e187ae0ffe79 |
 
 Sprint 01.–07.12.2026: Slots 09:00/12:00/15:00/17:00/19:00/21:00 (6 pro Tag), ab 08.12. wieder 12:00/17:00/19:00.
 Pause 03.–06.12.2026 (Creator, 03.12.): keine neuen Videos, die 5 fertigen auf Do–So verteilt. Aufgabe startet wieder Mo 07.12. 07:37.
 Neustart 08.12.2026 (Creator): 3 Videos pro Tag, Läufe 07:37/10:37/13:37, Slots 12:00/17:00/19:00.
-Nächster freier Slot: 18.12.2026 12:00
+Nächster freier Slot: 18.12.2026 17:00
