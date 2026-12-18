@@ -51,7 +51,7 @@
 - [x] In a town where every snowman comes alive at midnight (little Hana builds a tiny snowman who must stop a giant snowball rolling toward the town – twist: the giant snowball is the snowman's grandpa) – RC50
 - [x] In a town where every time you sneeze, a random object turns to gold (allergic janitor Gus sneezes through the museum during the royal gala – the queen's dog, the fire alarm, the escape van of a jewel thief; a golden-statue chase – twist: the thief is allergic too and sneezes himself into gold) – RC51
 - [x] In a town where your pet turns into a giant robot when you whistle (shy kid Milo whistles by accident at the science fair; his hamster-robot stomps across the bridge to stop a runaway rocket – twist: the principal's goldfish is a robot too) – RC52
-- [ ] In a town where the moon swaps places with the sun every Friday (night-owl baker Rosa must deliver 100 donuts to the beach party before the sun crashes into the ocean – twist: the moon wanted a vacation)
+- [x] In a town where the moon swaps places with the sun every Friday (night-owl baker Rosa must deliver 100 donuts to the beach party before the sun crashes into the ocean – twist: the moon wanted a vacation) – RC53 (Nora instead of Rosa)
 - [ ] In a town where every hiccup makes you bounce 10 meters high (shy librarian Theo gets hiccups during the city's big parade and bounces over floats, the giant balloon and the mayor's stage – twist: the mayor's speech is cured only when Theo scares him by landing on his head)
 - [ ] In a town where you swap sizes with the last person you shook hands with (tiny jockey Lulu shakes hands with the giant wrestler right before the horse race – she becomes huge, he becomes tiny and must ride – twist: the horse shook hands with a hamster)
 
