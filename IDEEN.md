@@ -45,7 +45,7 @@
 - [x] Was wäre, wenn jede Tür, die Bob öffnet, in ein anderes Jahrhundert führt? → gepostet 17.12.2026 17:00
 - [x] Was wäre, wenn Bob einen Tag lang der einzige Mensch ist, der fliegen kann – und Kevin will das Geheimnis klauen? → gepostet 17.12.2026 19:00
 - [x] Was wäre, wenn Bobs Schneemann nachts lebendig wird – und vor dem Tauwetter fliehen muss? → gepostet 18.12.2026 12:00
-- [ ] Was wäre, wenn Bob jeden Tag ein Haustier mehr bekommt – und am siebten Tag ist es ein Drache?
+- [x] Was wäre, wenn Bob jeden Tag ein Haustier mehr bekommt – und am siebten Tag ist es ein Drache? → gepostet 18.12.2026 17:00
 - [ ] Was wäre, wenn alle Uhren der Stadt plötzlich rückwärts laufen – nur Bob merkt es?
 - [ ] Was wäre, wenn Bob in einem Videospiel aufwacht und nur noch 3 Leben hat?
 
@@ -62,3 +62,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (15.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
 (16.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
 (17.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
+(18.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
