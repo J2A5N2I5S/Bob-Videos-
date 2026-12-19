@@ -48,7 +48,7 @@
 - [x] Was wäre, wenn Bob jeden Tag ein Haustier mehr bekommt – und am siebten Tag ist es ein Drache? → gepostet 18.12.2026 17:00
 - [x] Was wäre, wenn alle Uhren der Stadt plötzlich rückwärts laufen – nur Bob merkt es? → gepostet 18.12.2026 19:00
 - [x] Was wäre, wenn Bob in einem Videospiel aufwacht und nur noch 3 Leben hat? → gepostet 19.12.2026 12:00
-- [ ] Was wäre, wenn Bobs Lieblingsbuch ihn hineinzieht – und er das letzte Kapitel selbst schreiben muss?
+- [x] Was wäre, wenn Bobs Lieblingsbuch ihn hineinzieht – und er das letzte Kapitel selbst schreiben muss? → gepostet 19.12.2026 17:00
 - [ ] Was wäre, wenn am Silvesterabend jede Rakete einen Wunsch mitnimmt – und Kevin alle Raketen klaut?
 - [ ] Was wäre, wenn Bob jeden Morgen eine Superkraft hat – aber immer nur bis zum Mittagessen?
 
@@ -66,3 +66,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (16.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
 (17.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
 (18.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
+(19.12.2026 07:37: Statistik über vidIQ (5 Add-on-Credits) – letzte 10 Videos liegen eng beieinander (222–273 Aufrufe; Uhren rückwärts 270, 10 Jahre älter 273, Schulranzen 256) → kein Thema deutlich stärker, keine Fortsetzung eingeschoben, nächste Idee genommen.)
