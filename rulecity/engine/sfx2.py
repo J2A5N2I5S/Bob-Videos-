@@ -60,6 +60,10 @@ def roar():
     f=np.where(t<.25,70+t*200,120-(t-.25)*40); g=np.sin(2*np.pi*np.cumsum(f)/SR)
     return (y*(.6+.4*np.sign(np.sin(2*np.pi*28*t)))*.7+g*.6)*np.minimum(1,t/.06)*np.minimum(1,(d-t)/.3)
 F.update(roar=roar)
+def hic():
+    d=.22; n=int(d*SR); t=np.arange(n)/SR; f=np.where(t<.05,500+t*9000,950-(t-.05)*2500); return (np.sin(2*np.pi*np.cumsum(f)/SR)*.8+rng.standard_normal(n)*.15)*np.minimum(1,t/.004)*np.exp(-t*14)
+def splashs(): n=int(.9*SR); x=rng.standard_normal(n); y=x-np.concatenate([[0],x[:-1]])*.6; return y*env(n,.003,.25)*.7
+F.update(hic=hic,splash=splashs)
 for c in C['cuts']: add(mix,c-.18,whoosh(),.18)
 for e in C['events']:
     k,t,g=e[0],e[1],e[2]
