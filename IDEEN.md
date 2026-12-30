@@ -52,7 +52,7 @@
 - [x] Was wäre, wenn am Silvesterabend jede Rakete einen Wunsch mitnimmt – und Kevin alle Raketen klaut? → gepostet 19.12.2026 19:00
 - [x] Was wäre, wenn Bob jeden Morgen eine Superkraft hat – aber immer nur bis zum Mittagessen? → gepostet 30.12.2026 12:00
 - [ ] Was wäre, wenn der fliegende Toaster zurückkommt – mit Superkräften für die ganze Stadt? (Superkraft TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
-- [ ] Was wäre, wenn Bobs Schatten über Nacht in eine andere Stadt umzieht?
+- [x] Was wäre, wenn Bobs Schatten über Nacht in eine andere Stadt umzieht? → gepostet 30.12.2026 17:00
 - [ ] Was wäre, wenn jedes Mal, wenn Bob gähnt, ein Tier im Zoo einschläft – mitten im Zirkusauftritt?
 - [ ] Was wäre, wenn Bob eine Woche lang alles rückwärts sprechen muss – und Kevin versteht ihn als Einziger?
 
