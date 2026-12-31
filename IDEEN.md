@@ -56,7 +56,10 @@
 - [ ] Was wäre, wenn der fliegende Toaster zurückkommt – mit Superkräften für die ganze Stadt? (Superkraft TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
 - [x] Was wäre, wenn Bobs Schatten über Nacht in eine andere Stadt umzieht? → gepostet 30.12.2026 17:00
 - [x] Was wäre, wenn jedes Mal, wenn Bob gähnt, ein Tier im Zoo einschläft – mitten im Zirkusauftritt? → gepostet 30.12.2026 19:00
-- [ ] Was wäre, wenn Bob eine Woche lang alles rückwärts sprechen muss – und Kevin versteht ihn als Einziger?
+- [x] Was wäre, wenn Bob eine Woche lang alles rückwärts sprechen muss – und Kevin versteht ihn als Einziger? → gepostet 31.12.2026 17:00
+- [ ] Was wäre, wenn jeder Geburtstagswunsch sofort wahr wird – aber nur für den, der neben dir steht?
+- [ ] Was wäre, wenn Bobs Fahrrad eines Morgens sprechen kann – und nur noch dorthin fährt, wo es selbst hin will?
+- [ ] Was wäre, wenn jedes Mal, wenn Bob niest, ein Gegenstand in der Nähe lebendig wird?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
