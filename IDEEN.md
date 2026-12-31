@@ -1,5 +1,7 @@
 # Ideen-Warteschlange (oben = als Nächstes)
 
+- [x] Was wäre, wenn Kevins Schatten bei Bob einzieht? – Schatten TEIL 2 (Fortsetzung, weil „Schatten zieht um“ mit 829 Aufrufen gut 3× so stark lief wie alle anderen) → gepostet 31.12.2026 12:00
+- [ ] Schatten TEIL 3: Kevin zieht bei Bob ein – WG mit zwei Schatten (nur nehmen, wenn Teil 2 gut läuft)
 - [x] Was wäre, wenn dein Spiegelbild aus dem Spiegel steigt? – Spiegelbild TEIL 2 (Fortsetzung, weil „Spiegelbild“ mit 234 Aufrufen klar das stärkste Video war) → gepostet 01.12.2026 09:00
 - [ ] Spiegelbild TEIL 3: Das zwinkernde Spiegelbild ist zurück (Fortsetzung, falls Teil 2 gut läuft – erst nach Statistik-Check um 07:37 nehmen)
 - [x] Was wäre, wenn die Zeit jedes Mal stehen bleibt, wenn du die Luft anhältst? (Idee des Creators) → gepostet 01.12.2026 19:00
@@ -72,3 +74,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (18.12.2026 07:37: Statistik-Check nicht möglich – vidIQ-Credits weiter bei 0 (Reset 29.12.). Spiegelbild Teil 3 + Sterne Teil 2 zurückgestellt, nächste Idee genommen.)
 (19.12.2026 07:37: Statistik über vidIQ (5 Add-on-Credits) – letzte 10 Videos liegen eng beieinander (222–273 Aufrufe; Uhren rückwärts 270, 10 Jahre älter 273, Schulranzen 256) → kein Thema deutlich stärker, keine Fortsetzung eingeschoben, nächste Idee genommen.)
 (30.12.2026 07:37: Statistik über vidIQ (5 Credits nach Tages-Claim) – letzte 10 Videos eng beieinander (235–288 Aufrufe; Uhren rückwärts 288, Silvester 284, 10 Jahre älter 278) → keine Fortsetzung eingeschoben; Spiegelbild Teil 3 + Sterne Teil 2 weiter zurückgestellt, nächste Idee genommen.)
+(31.12.2026 07:37: Statistik über vidIQ (5 Credits nach Tages-Claim) – „Schatten zieht um“ 829 Aufrufe, alle anderen 218–289 (Gähnen 218, Uhren rückwärts 289, Silvester 288) → Schatten TEIL 2 eingeschoben und gemacht.)
