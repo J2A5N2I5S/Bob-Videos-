@@ -57,7 +57,7 @@
 - [x] Was wäre, wenn Bobs Schatten über Nacht in eine andere Stadt umzieht? → gepostet 30.12.2026 17:00
 - [x] Was wäre, wenn jedes Mal, wenn Bob gähnt, ein Tier im Zoo einschläft – mitten im Zirkusauftritt? → gepostet 30.12.2026 19:00
 - [x] Was wäre, wenn Bob eine Woche lang alles rückwärts sprechen muss – und Kevin versteht ihn als Einziger? → gepostet 31.12.2026 17:00
-- [ ] Was wäre, wenn jeder Geburtstagswunsch sofort wahr wird – aber nur für den, der neben dir steht?
+- [x] Was wäre, wenn jeder Geburtstagswunsch sofort wahr wird – aber nur für den, der neben dir steht? → gepostet 31.12.2026 19:00
 - [ ] Was wäre, wenn Bobs Fahrrad eines Morgens sprechen kann – und nur noch dorthin fährt, wo es selbst hin will?
 - [ ] Was wäre, wenn jedes Mal, wenn Bob niest, ein Gegenstand in der Nähe lebendig wird?
 
