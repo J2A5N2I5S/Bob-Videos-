@@ -58,8 +58,11 @@
 - [x] Was wäre, wenn jedes Mal, wenn Bob gähnt, ein Tier im Zoo einschläft – mitten im Zirkusauftritt? → gepostet 30.12.2026 19:00
 - [x] Was wäre, wenn Bob eine Woche lang alles rückwärts sprechen muss – und Kevin versteht ihn als Einziger? → gepostet 31.12.2026 17:00
 - [x] Was wäre, wenn jeder Geburtstagswunsch sofort wahr wird – aber nur für den, der neben dir steht? → gepostet 31.12.2026 19:00
-- [ ] Was wäre, wenn Bobs Fahrrad eines Morgens sprechen kann – und nur noch dorthin fährt, wo es selbst hin will?
+- [x] Was wäre, wenn Bobs Fahrrad eines Morgens sprechen kann – und nur noch dorthin fährt, wo es selbst hin will? → gepostet 01.01.2027 12:00
 - [ ] Was wäre, wenn jedes Mal, wenn Bob niest, ein Gegenstand in der Nähe lebendig wird?
+- [ ] Was wäre, wenn Bobs Regenschirm ihn bei jedem Windstoß in eine andere Stadt fliegt?
+- [ ] Was wäre, wenn Bob eine Woche lang jeden Gedanken als Sprechblase über dem Kopf hätte – und Kevin sie alle liest?
+- [ ] Was wäre, wenn Bobs Lieblingslied nachts aus dem Radio klettert und die Stadt zum Tanzen zwingt?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
@@ -78,3 +81,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (19.12.2026 07:37: Statistik über vidIQ (5 Add-on-Credits) – letzte 10 Videos liegen eng beieinander (222–273 Aufrufe; Uhren rückwärts 270, 10 Jahre älter 273, Schulranzen 256) → kein Thema deutlich stärker, keine Fortsetzung eingeschoben, nächste Idee genommen.)
 (30.12.2026 07:37: Statistik über vidIQ (5 Credits nach Tages-Claim) – letzte 10 Videos eng beieinander (235–288 Aufrufe; Uhren rückwärts 288, Silvester 284, 10 Jahre älter 278) → keine Fortsetzung eingeschoben; Spiegelbild Teil 3 + Sterne Teil 2 weiter zurückgestellt, nächste Idee genommen.)
 (31.12.2026 07:37: Statistik über vidIQ (5 Credits nach Tages-Claim) – „Schatten zieht um“ 829 Aufrufe, alle anderen 218–289 (Gähnen 218, Uhren rückwärts 289, Silvester 288) → Schatten TEIL 2 eingeschoben und gemacht.)
+(01.01.2027 07:37: Statistik über vidIQ (5 Credits nach Tages-Claim) – „Schatten zieht um“ 832, Schatten Teil 2 nur 262, alle anderen 191–290 (Geburtstagswunsch 191, Rückwärts sprechen 250, Gähnen 221) → Teil 2 lief nicht deutlich besser, keine Fortsetzung eingeschoben; Schatten Teil 3, Spiegelbild Teil 3, Sterne Teil 2, Superkraft Teil 2 zurückgestellt, Fahrrad-Idee genommen.)
