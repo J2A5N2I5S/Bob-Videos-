@@ -64,6 +64,12 @@ def hic():
     d=.22; n=int(d*SR); t=np.arange(n)/SR; f=np.where(t<.05,500+t*9000,950-(t-.05)*2500); return (np.sin(2*np.pi*np.cumsum(f)/SR)*.8+rng.standard_normal(n)*.15)*np.minimum(1,t/.004)*np.exp(-t*14)
 def splashs(): n=int(.9*SR); x=rng.standard_normal(n); y=x-np.concatenate([[0],x[:-1]])*.6; return y*env(n,.003,.25)*.7
 F.update(hic=hic,splash=splashs)
+def clapS():
+    n=int(.14*SR); o=np.zeros(n)
+    for k,d in enumerate((0,.009,.018)):
+        i=int(d*SR); m=n-i; x=rng.standard_normal(m); y=x-np.concatenate([[0],x[:-1]])*.9; o[i:]+=y*env(m,.0005,.012 if k<2 else .05)*(1 if k==2 else .6)
+    return o*1.1
+F.update(clap=clapS)
 for c in C['cuts']: add(mix,c-.18,whoosh(),.18)
 for e in C['events']:
     k,t,g=e[0],e[1],e[2]
