@@ -65,7 +65,8 @@
 - [x] Was wäre, wenn Bobs Lieblingslied nachts aus dem Radio klettert und die Stadt zum Tanzen zwingt? → gepostet 02.01.2027 17:00
 - [ ] Was wäre, wenn der grummelige schiefe Ton aus Kevins Radio die ganze Stadt falsch tanzen lässt? (Lieblingslied TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
 - [ ] Was wäre, wenn der Dino aus dem Museum bei Bob einziehen will? (Niesen TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
-- [ ] Was wäre, wenn Bobs Hausschuhe nachts heimlich Fußball spielen – und Kevin ihre Schuhbänder klaut?
+- [x] Was wäre, wenn Bobs Hausschuhe nachts heimlich Fußball spielen – und Kevin ihre Schuhbänder klaut? → gepostet 02.01.2027 19:00
+- [ ] Was wäre, wenn Kevins Sneaker bei Bob einziehen – und Kevin in Socken um sie kämpft? (Hausschuhe TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
 - [ ] Was wäre, wenn die Bergziege mit ihrem Schirm Bob jeden Tag an einen neuen Ort entführt? (Regenschirm TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
 - [ ] Was wäre, wenn jeder Stein, den Bob in einen Brunnen wirft, einen Wunsch von jemand anderem erfüllt?
 
