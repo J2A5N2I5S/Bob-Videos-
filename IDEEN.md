@@ -61,12 +61,15 @@
 - [x] Was wäre, wenn Bobs Fahrrad eines Morgens sprechen kann – und nur noch dorthin fährt, wo es selbst hin will? → gepostet 01.01.2027 12:00
 - [x] Was wäre, wenn jedes Mal, wenn Bob niest, ein Gegenstand in der Nähe lebendig wird? → gepostet 01.01.2027 17:00
 - [x] Was wäre, wenn Bobs Regenschirm ihn bei jedem Windstoß in eine andere Stadt fliegt? → gepostet 01.01.2027 19:00
-- [ ] Was wäre, wenn Bob eine Woche lang jeden Gedanken als Sprechblase über dem Kopf hätte – und Kevin sie alle liest?
+- [x] Was wäre, wenn Bob eine Woche lang jeden Gedanken als Sprechblase über dem Kopf hätte – und Kevin sie alle liest? → gepostet 02.01.2027 12:00
 - [ ] Was wäre, wenn Bobs Lieblingslied nachts aus dem Radio klettert und die Stadt zum Tanzen zwingt?
 - [ ] Was wäre, wenn der Dino aus dem Museum bei Bob einziehen will? (Niesen TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
 - [ ] Was wäre, wenn Bobs Hausschuhe nachts heimlich Fußball spielen – und Kevin ihre Schuhbänder klaut?
 - [ ] Was wäre, wenn die Bergziege mit ihrem Schirm Bob jeden Tag an einen neuen Ort entführt? (Regenschirm TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
 - [ ] Was wäre, wenn jeder Stein, den Bob in einen Brunnen wirft, einen Wunsch von jemand anderem erfüllt?
+
+- [ ] Was wäre, wenn Bobs Spiegelbild im Schaufenster plötzlich eigene Einkäufe macht?
+- [ ] Was wäre, wenn jede Seifenblase, die Bob pustet, einen Ort für eine Stunde einfriert?
 
 Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – Statistik über vidIQ prüfen.
 (30.11.2026 07:37: noch keine Aufrufe-Daten – erstes Video geht erst 30.11. 12:00 online.)
@@ -86,3 +89,4 @@ Erfolgreiche Themen (nach Aufrufen) bekommen eine Fortsetzung „Teil 2“ – S
 (30.12.2026 07:37: Statistik über vidIQ (5 Credits nach Tages-Claim) – letzte 10 Videos eng beieinander (235–288 Aufrufe; Uhren rückwärts 288, Silvester 284, 10 Jahre älter 278) → keine Fortsetzung eingeschoben; Spiegelbild Teil 3 + Sterne Teil 2 weiter zurückgestellt, nächste Idee genommen.)
 (31.12.2026 07:37: Statistik über vidIQ (5 Credits nach Tages-Claim) – „Schatten zieht um“ 829 Aufrufe, alle anderen 218–289 (Gähnen 218, Uhren rückwärts 289, Silvester 288) → Schatten TEIL 2 eingeschoben und gemacht.)
 (01.01.2027 07:37: Statistik über vidIQ (5 Credits nach Tages-Claim) – „Schatten zieht um“ 832, Schatten Teil 2 nur 262, alle anderen 191–290 (Geburtstagswunsch 191, Rückwärts sprechen 250, Gähnen 221) → Teil 2 lief nicht deutlich besser, keine Fortsetzung eingeschoben; Schatten Teil 3, Spiegelbild Teil 3, Sterne Teil 2, Superkraft Teil 2 zurückgestellt, Fahrrad-Idee genommen.)
+(02.01.2027 07:37: Statistik über vidIQ (5 Credits nach Tages-Claim) – „Schatten zieht um“ 835, alle anderen 181–291 (Regenschirm 215, Niesen 192, Fahrrad 181, Schatten Teil 2 263) → kein neues Thema deutlich stärker, keine Fortsetzung eingeschoben; Gedanken-Sprechblasen-Idee genommen.)
