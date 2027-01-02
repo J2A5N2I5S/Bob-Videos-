@@ -70,6 +70,16 @@ def clapS():
         i=int(d*SR); m=n-i; x=rng.standard_normal(m); y=x-np.concatenate([[0],x[:-1]])*.9; o[i:]+=y*env(m,.0005,.012 if k<2 else .05)*(1 if k==2 else .6)
     return o*1.1
 F.update(clap=clapS)
+def bark(f0=520):
+    d=.2; n=int(d*SR); t=np.arange(n)/SR; ph=np.cumsum(np.linspace(f0,f0*.5,n))/SR
+    x=(2*(ph%1)-1)*.7+rng.standard_normal(n)*.25; x=np.convolve(x,np.ones(5)/5,'same')
+    return x*np.minimum(1,t/.006)*np.exp(-t*12)*1.3
+def barks(d):
+    n=int(d*SR); o=np.zeros(n+int(.3*SR)); k=int(d*9)
+    for i in range(k):
+        s=bark(300+rng.random()*700); j=int(rng.random()*d*SR); o[j:j+len(s)]+=s*(.4+rng.random()*.6)
+    return o[:n]*np.minimum(1,np.arange(n)/SR/.1)
+F.update(bark=bark)
 for c in C['cuts']: add(mix,c-.18,whoosh(),.18)
 for e in C['events']:
     k,t,g=e[0],e[1],e[2]
@@ -77,6 +87,7 @@ for e in C['events']:
     elif k=='grind': add(mix,t,grind(e[3]),g)
     elif k=='cheer': add(mix,t,cheer(e[3]),g)
     elif k=='flap': add(mix,t,flap(e[3]),g)
+    elif k=='barks': add(mix,t,barks(e[3]),g)
     else: add(mix,t,F[k](),g)
 w=np.stack([mus*.2+mix]*2,1); w=np.clip(w,-1,1)
 with wave.open(f'{V}/sfx.wav','wb') as f: f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes((w*32000).astype('<i2').tobytes())
