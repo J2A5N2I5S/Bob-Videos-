@@ -62,7 +62,8 @@
 - [x] Was wäre, wenn jedes Mal, wenn Bob niest, ein Gegenstand in der Nähe lebendig wird? → gepostet 01.01.2027 17:00
 - [x] Was wäre, wenn Bobs Regenschirm ihn bei jedem Windstoß in eine andere Stadt fliegt? → gepostet 01.01.2027 19:00
 - [x] Was wäre, wenn Bob eine Woche lang jeden Gedanken als Sprechblase über dem Kopf hätte – und Kevin sie alle liest? → gepostet 02.01.2027 12:00
-- [ ] Was wäre, wenn Bobs Lieblingslied nachts aus dem Radio klettert und die Stadt zum Tanzen zwingt?
+- [x] Was wäre, wenn Bobs Lieblingslied nachts aus dem Radio klettert und die Stadt zum Tanzen zwingt? → gepostet 02.01.2027 17:00
+- [ ] Was wäre, wenn der grummelige schiefe Ton aus Kevins Radio die ganze Stadt falsch tanzen lässt? (Lieblingslied TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
 - [ ] Was wäre, wenn der Dino aus dem Museum bei Bob einziehen will? (Niesen TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
 - [ ] Was wäre, wenn Bobs Hausschuhe nachts heimlich Fußball spielen – und Kevin ihre Schuhbänder klaut?
 - [ ] Was wäre, wenn die Bergziege mit ihrem Schirm Bob jeden Tag an einen neuen Ort entführt? (Regenschirm TEIL 2 – nur nehmen, wenn Teil 1 gut läuft)
